@@ -619,14 +619,14 @@ git-tree-sha1 = "5cd1a9728ba4bf5830f6d2857d25598ba47c144b"
     url = "https://files.gap-system.org/pkg/grpconst-2.7.0.tar.gz"
 
 [GAP_pkg_guarana]
-git-tree-sha1 = "e16a454c20f6e33ef785702b51225f594faeb17d"
+git-tree-sha1 = "47938b872e06b3da570811290abe41e65fff911b"
 
     [[GAP_pkg_guarana.download]]
-    sha256 = "14b487e9663bb0ad59aea03e2361631eb093f20f647b2574b31a05002eab12ed"
-    url = "https://github.com/gap-packages/guarana/releases/download/v0.96.3/guarana-0.96.3.tar.gz"
+    sha256 = "81110b1f751f46ab8f4ba7782a61e85eef2c999694520146ebd00284699574b3"
+    url = "https://github.com/gap-packages/guarana/releases/download/v0.96.4/guarana-0.96.4.tar.gz"
     [[GAP_pkg_guarana.download]]
-    sha256 = "14b487e9663bb0ad59aea03e2361631eb093f20f647b2574b31a05002eab12ed"
-    url = "https://files.gap-system.org/pkg/guarana-0.96.3.tar.gz"
+    sha256 = "81110b1f751f46ab8f4ba7782a61e85eef2c999694520146ebd00284699574b3"
+    url = "https://files.gap-system.org/pkg/guarana-0.96.4.tar.gz"
 
 [GAP_pkg_guava]
 git-tree-sha1 = "a56495c36355f2a9c3a5740f10d9d86f02adc875"
