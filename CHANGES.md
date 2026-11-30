@@ -3,6 +3,7 @@
 ## Version 0.17.12-DEV (released YYYY-MM-DD)
 
 - Updated for compatibility with Julia 1.15 nightly builds
+- Update the `guarana` GAP package to 0.96.4
 
 ## Version 0.17.11 (released 2026-11-10)
 
