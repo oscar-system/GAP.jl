@@ -4,8 +4,10 @@
 
 - Declare compatibility with AbstractAlgebra 0.52
 - Declare compatibility with Nemo 0.58
+- Update the `guarana` GAP package to 0.96.4
 - Speed up conversion of `Bool`s, wrapped Julia objects and component
   or positional GAP objects between GAP and Julia
+- Updated for compatibility with Julia 1.15 nightly builds
 - Several "behind the scenes" changes that should be invisible for most users
 
 ## Version 0.17.11 (released 2026-11-10)
