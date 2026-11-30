@@ -1,6 +1,6 @@
 # Changes in GAP.jl
 
-## Version 0.17.12-DEV (released YYYY-MM-DD)
+## Version 0.17.12 (released 2026-11-30)
 
 - Declare compatibility with AbstractAlgebra 0.52
 - Declare compatibility with Nemo 0.58

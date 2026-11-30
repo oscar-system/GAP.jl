@@ -18,8 +18,8 @@ SetPackageInfo( rec(
 
 PackageName := "JuliaInterface",
 Subtitle := "Interface to Julia",
-Version := "0.17.11",
-Date := "10/11/2026", # dd/mm/yyyy format
+Version := "0.17.12",
+Date := "30/11/2026", # dd/mm/yyyy format
 License := "LGPL-3.0-or-later",
 
 Persons := [
