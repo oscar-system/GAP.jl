@@ -140,6 +140,7 @@ makedocs(
     checkdocs = :public,
     doctest = false,
     doctestfilters = GAP.GAP_doctestfilters,
+    meta = GAP.docmeta(),
     pages = GAP.GAP_docs_pages,
 )
 

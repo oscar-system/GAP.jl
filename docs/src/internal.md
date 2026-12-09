@@ -1,8 +1,3 @@
-```@meta
-CurrentModule = GAP
-DocTestSetup = :(using GAP)
-```
-
 # Internal
 
 ```@docs
