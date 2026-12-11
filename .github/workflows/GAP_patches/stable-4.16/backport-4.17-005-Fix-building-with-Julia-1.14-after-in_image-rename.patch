@@ -1,0 +1,40 @@
+From 2a6d5778165030ce6b66248ae1c511a375ed02e3 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Lars=20G=C3=B6ttgens?= <lars.goettgens@rwth-aachen.de>
+Date: Mon, 30 Nov 2026 16:32:19 +0100
+Subject: [PATCH 2/2] Fix building with Julia 1.14 after `in_image` rename
+ (#6913)
+
+Backport of gap-system/gap#6913 to v4.16.1; drop it once GAP is updated
+to v4.17.0.
+
+Julia renamed the object header bit `in_image` to `perm` in
+JuliaLang/julia#64913, which #6848 adapted to for Julia 1.15. The
+rename was backported to Julia 1.14 (JuliaLang/julia#65290), so
+building against 1.14.0-beta1.197 and later fails. Building against
+1.14.0-beta1 is no longer supported, as `julia.h` offers nothing
+to test for the rename.
+
+Assisted-by: Generative AI
+(cherry picked from commit 82d0d980a1be72f1a0c143e415a2a61b2cfbc8f0)
+---
+ src/julia_gc.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/src/julia_gc.c b/src/julia_gc.c
+index 3943303..eb4f1dd 100644
+--- a/src/julia_gc.c
++++ b/src/julia_gc.c
+@@ -293,11 +293,11 @@ static inline int JMarkTyped(jl_ptls_t ptls, void * obj, jl_datatype_t * ty)
+ }
+ 
+ // Return whether `v` is never freed, as indicated by bits in its header:
+-// it lives in a system or package image, or (since Julia 1.15) was
++// it lives in a system or package image, or (since Julia 1.14) was
+ // allocated by `jl_gc_permobj`.
+ static inline int IsPermanentObj(jl_value_t * v)
+ {
+-#if JULIA_VERSION_MAJOR == 1 && JULIA_VERSION_MINOR < 15
++#if JULIA_VERSION_MAJOR == 1 && JULIA_VERSION_MINOR < 14
+     return jl_astaggedvalue(v)->bits.in_image;
+ #else
+     return jl_astaggedvalue(v)->bits.perm;
