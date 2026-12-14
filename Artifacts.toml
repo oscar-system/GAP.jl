@@ -59,14 +59,14 @@ git-tree-sha1 = "809593e819b916279aa515bc8644a9c1e5ab2a96"
     url = "https://files.gap-system.org/pkg/alnuth-4.0.2.tar.gz"
 
 [GAP_pkg_anupq]
-git-tree-sha1 = "19d8742f55126ea3c6684857f02f61a39fe01378"
+git-tree-sha1 = "19c2dfd6c7deb4a7f5f75c76f4b7d06073144f7e"
 
     [[GAP_pkg_anupq.download]]
-    sha256 = "6a1b25ddcdb05abd933911f8e0e718b195d24b502e5d098d4b431db5f371ffc2"
-    url = "https://github.com/gap-packages/anupq/releases/download/v3.3.3/anupq-3.3.3.tar.gz"
+    sha256 = "9a4433c3fe5de129671d7a314eeba7798dca8bbe86b722f7fd34e3c4994231a0"
+    url = "https://github.com/gap-packages/anupq/releases/download/v3.4.0/anupq-3.4.0.tar.gz"
     [[GAP_pkg_anupq.download]]
-    sha256 = "6a1b25ddcdb05abd933911f8e0e718b195d24b502e5d098d4b431db5f371ffc2"
-    url = "https://files.gap-system.org/pkg/anupq-3.3.3.tar.gz"
+    sha256 = "9a4433c3fe5de129671d7a314eeba7798dca8bbe86b722f7fd34e3c4994231a0"
+    url = "https://files.gap-system.org/pkg/anupq-3.4.0.tar.gz"
 
 [GAP_pkg_atlasrep]
 git-tree-sha1 = "0dc85936b08e0605d701cfa236bf6b78bb509c2e"
@@ -79,14 +79,14 @@ git-tree-sha1 = "0dc85936b08e0605d701cfa236bf6b78bb509c2e"
     url = "https://files.gap-system.org/pkg/atlasrep-2.1.12.tar.gz"
 
 [GAP_pkg_autodoc]
-git-tree-sha1 = "fdd986222ecc636c58d1b27e13791951b5313d1f"
+git-tree-sha1 = "d32c39db4ac1bf2c88a527878f665d840eed9d6d"
 
     [[GAP_pkg_autodoc.download]]
-    sha256 = "df6e753d90223add6c877c6723c3a30e1faaf2d684ce22ec6663b8720ce436dc"
-    url = "https://github.com/gap-packages/AutoDoc/releases/download/v2026.06.30/AutoDoc-2026.06.30.tar.gz"
+    sha256 = "ca84cd30bde7810ffcacafd2e6454d2dae46bdc65f606ae0e0549b6e02587129"
+    url = "https://github.com/gap-packages/AutoDoc/releases/download/v2026.11.15/AutoDoc-2026.11.15.tar.gz"
     [[GAP_pkg_autodoc.download]]
-    sha256 = "df6e753d90223add6c877c6723c3a30e1faaf2d684ce22ec6663b8720ce436dc"
-    url = "https://files.gap-system.org/pkg/AutoDoc-2026.06.30.tar.gz"
+    sha256 = "ca84cd30bde7810ffcacafd2e6454d2dae46bdc65f606ae0e0549b6e02587129"
+    url = "https://files.gap-system.org/pkg/AutoDoc-2026.11.15.tar.gz"
 
 [GAP_pkg_automata]
 git-tree-sha1 = "d818293f6ab95977283a186640fad27e04d2b086"
@@ -99,44 +99,44 @@ git-tree-sha1 = "d818293f6ab95977283a186640fad27e04d2b086"
     url = "https://files.gap-system.org/pkg/automata-1.17.tar.gz"
 
 [GAP_pkg_automgrp]
-git-tree-sha1 = "ab5424fab43039986ac8b7d4040acc0edbaef366"
+git-tree-sha1 = "84be5f2a4eaa20f26763007d01fa37555bf01cc8"
 
     [[GAP_pkg_automgrp.download]]
-    sha256 = "7793f16bb7f8b16a9b459cd3a3f1c118abf3cb3aa46b5f65703e5d2bceb53eca"
-    url = "https://github.com/gap-packages/automgrp/releases/download/v1.3.3/automgrp-1.3.3.tar.gz"
+    sha256 = "c40c5c346b84b3da19b79e373632f9e944af23ca428fde45948b9d4c2a740488"
+    url = "https://github.com/gap-packages/automgrp/releases/download/v1.4.0/automgrp-1.4.0.tar.gz"
     [[GAP_pkg_automgrp.download]]
-    sha256 = "7793f16bb7f8b16a9b459cd3a3f1c118abf3cb3aa46b5f65703e5d2bceb53eca"
-    url = "https://files.gap-system.org/pkg/automgrp-1.3.3.tar.gz"
+    sha256 = "c40c5c346b84b3da19b79e373632f9e944af23ca428fde45948b9d4c2a740488"
+    url = "https://files.gap-system.org/pkg/automgrp-1.4.0.tar.gz"
 
 [GAP_pkg_autpgrp]
-git-tree-sha1 = "5dce18381dca34b8630578c7ae4985adc8a1ea8f"
+git-tree-sha1 = "955addd4e09bdca25f6e6cea9416a6049c9eb3be"
 
     [[GAP_pkg_autpgrp.download]]
-    sha256 = "00c53afe289568f4da974d2b363cd8e6602e80f18e5b9be7fa8853354c9e96c7"
-    url = "https://github.com/gap-packages/autpgrp/releases/download/v1.12.0/autpgrp-1.12.0.tar.gz"
+    sha256 = "f8a27160fd551c8077f99cb99071cf756d20b679179d7d2fcbcda69940b7f811"
+    url = "https://github.com/gap-packages/autpgrp/releases/download/v1.13.1/autpgrp-1.13.1.tar.gz"
     [[GAP_pkg_autpgrp.download]]
-    sha256 = "00c53afe289568f4da974d2b363cd8e6602e80f18e5b9be7fa8853354c9e96c7"
-    url = "https://files.gap-system.org/pkg/autpgrp-1.12.0.tar.gz"
+    sha256 = "f8a27160fd551c8077f99cb99071cf756d20b679179d7d2fcbcda69940b7f811"
+    url = "https://files.gap-system.org/pkg/autpgrp-1.13.1.tar.gz"
 
 [GAP_pkg_browse]
-git-tree-sha1 = "e000ccbe88c130a318766e8d4e12d5e3d12e3d7f"
+git-tree-sha1 = "c95bcb5764b8ea517eda3abadcf77f40d879f1b2"
 
     [[GAP_pkg_browse.download]]
-    sha256 = "90f2e8f71aa4b9276a80370fc2503daeba9d3555e159a968559731da18be6b60"
-    url = "https://www.math.rwth-aachen.de/~Browse/Browse-1.8.23.tar.gz"
+    sha256 = "f4070d8b04876b1604b8ed214c1a3c172561e9b0763cfb853af4c726056964d6"
+    url = "https://www.math.rwth-aachen.de/~Browse/Browse-1.8.24.tar.gz"
     [[GAP_pkg_browse.download]]
-    sha256 = "90f2e8f71aa4b9276a80370fc2503daeba9d3555e159a968559731da18be6b60"
-    url = "https://files.gap-system.org/pkg/Browse-1.8.23.tar.gz"
+    sha256 = "f4070d8b04876b1604b8ed214c1a3c172561e9b0763cfb853af4c726056964d6"
+    url = "https://files.gap-system.org/pkg/Browse-1.8.24.tar.gz"
 
 [GAP_pkg_cap]
-git-tree-sha1 = "4cdd04e040f8f61f195896f0b9cd70555a3fe8b6"
+git-tree-sha1 = "3c008da24024d5b937e4aa311876d9effc725ac3"
 
     [[GAP_pkg_cap.download]]
-    sha256 = "ba1a5857f343d6f5ac3b46c65ff2f15b8c1de874f92be36c9dbbaed60f7595c8"
-    url = "https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.07-04/CAP-2026.07-04.tar.gz"
+    sha256 = "231f32c112739d2b50facd9dc01cbf2db677dd9ed8487beeb0446a47546d22bf"
+    url = "https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-16/CAP-2026.12-16.tar.gz"
     [[GAP_pkg_cap.download]]
-    sha256 = "ba1a5857f343d6f5ac3b46c65ff2f15b8c1de874f92be36c9dbbaed60f7595c8"
-    url = "https://files.gap-system.org/pkg/CAP-2026.07-04.tar.gz"
+    sha256 = "231f32c112739d2b50facd9dc01cbf2db677dd9ed8487beeb0446a47546d22bf"
+    url = "https://files.gap-system.org/pkg/CAP-2026.12-16.tar.gz"
 
 [GAP_pkg_caratinterface]
 git-tree-sha1 = "43697496ed54c4afade44673f3fb5d778ddfdd00"
@@ -149,14 +149,14 @@ git-tree-sha1 = "43697496ed54c4afade44673f3fb5d778ddfdd00"
     url = "https://files.gap-system.org/pkg/CaratInterface-2.3.11.tar.gz"
 
 [GAP_pkg_cddinterface]
-git-tree-sha1 = "e24d541fcf5a7aefdcc77380580af3318ec48dd2"
+git-tree-sha1 = "c116ba34e2c13ef88ca825225d73cace3576a57a"
 
     [[GAP_pkg_cddinterface.download]]
-    sha256 = "e425b0e87667df3f6e4c33cd2656bfc53602297620c91f60e322b29478954a2b"
-    url = "https://github.com/homalg-project/CddInterface/releases/download/v2026.03.02/CddInterface-2026.03.02.tar.gz"
+    sha256 = "fd98276ee335704b7147ab7dcb418544c3c114ca1918f18f9a09a7b798582458"
+    url = "https://github.com/homalg-project/CddInterface/releases/download/v2026.10.01/CddInterface-2026.10.01.tar.gz"
     [[GAP_pkg_cddinterface.download]]
-    sha256 = "e425b0e87667df3f6e4c33cd2656bfc53602297620c91f60e322b29478954a2b"
-    url = "https://files.gap-system.org/pkg/CddInterface-2026.03.02.tar.gz"
+    sha256 = "fd98276ee335704b7147ab7dcb418544c3c114ca1918f18f9a09a7b798582458"
+    url = "https://files.gap-system.org/pkg/CddInterface-2026.10.01.tar.gz"
 
 [GAP_pkg_circle]
 git-tree-sha1 = "d4f57e874137fe3699291a6dc1de0ef40ce1e33b"
@@ -169,14 +169,14 @@ git-tree-sha1 = "d4f57e874137fe3699291a6dc1de0ef40ce1e33b"
     url = "https://files.gap-system.org/pkg/circle-1.7.1.tar.gz"
 
 [GAP_pkg_classicalmaximals]
-git-tree-sha1 = "e68feaaf7b47a8d46e69692b9c2374c99d87820e"
+git-tree-sha1 = "6f5242b4b330d4818f3d52b1742af4f1a66c4d45"
 
     [[GAP_pkg_classicalmaximals.download]]
-    sha256 = "a7cf1888756a33ca90281cb428576e27000e0136f13aebf98f1caf6157288549"
-    url = "https://github.com/gap-packages/ClassicalMaximals/releases/download/v1.1/ClassicalMaximals-1.1.tar.gz"
+    sha256 = "d135497a690195c450d90fce967ccfb3692c3b78e236e5e6a6d9422e51658089"
+    url = "https://github.com/gap-packages/ClassicalMaximals/releases/download/v1.3/ClassicalMaximals-1.3.tar.gz"
     [[GAP_pkg_classicalmaximals.download]]
-    sha256 = "a7cf1888756a33ca90281cb428576e27000e0136f13aebf98f1caf6157288549"
-    url = "https://files.gap-system.org/pkg/ClassicalMaximals-1.1.tar.gz"
+    sha256 = "d135497a690195c450d90fce967ccfb3692c3b78e236e5e6a6d9422e51658089"
+    url = "https://files.gap-system.org/pkg/ClassicalMaximals-1.3.tar.gz"
 
 [GAP_pkg_classicpres]
 git-tree-sha1 = "e2e77820712b84ab348d3d68e46276bf645a631b"
@@ -189,14 +189,14 @@ git-tree-sha1 = "e2e77820712b84ab348d3d68e46276bf645a631b"
     url = "https://files.gap-system.org/pkg/classicpres1.25.tar.gz"
 
 [GAP_pkg_cohomolo]
-git-tree-sha1 = "bd662fb1cd8d7b6b919bfb905985e5f115d72893"
+git-tree-sha1 = "2831faa64c620a423d779b990d8d08fb9c61ed10"
 
     [[GAP_pkg_cohomolo.download]]
-    sha256 = "456a1506194ba66c75838933bed07076ad2f4f29be27b7d23410de6537df6c1b"
-    url = "https://github.com/gap-packages/cohomolo/releases/download/v1.7.0/cohomolo-1.7.0.tar.gz"
+    sha256 = "ab54f79ecd443eeb16703ddc15478c89a4e4d5e12e8051ba76aec6baf220539f"
+    url = "https://github.com/gap-packages/cohomolo/releases/download/v1.7.1/cohomolo-1.7.1.tar.gz"
     [[GAP_pkg_cohomolo.download]]
-    sha256 = "456a1506194ba66c75838933bed07076ad2f4f29be27b7d23410de6537df6c1b"
-    url = "https://files.gap-system.org/pkg/cohomolo-1.7.0.tar.gz"
+    sha256 = "ab54f79ecd443eeb16703ddc15478c89a4e4d5e12e8051ba76aec6baf220539f"
+    url = "https://files.gap-system.org/pkg/cohomolo-1.7.1.tar.gz"
 
 [GAP_pkg_congruence]
 git-tree-sha1 = "ebca071e5c34682980f0a5ed5fba7c0835070d9a"
@@ -299,14 +299,14 @@ git-tree-sha1 = "f11cb5324f0e6d15f2020be9bf871751d299b918"
     url = "https://files.gap-system.org/pkg/cubefree-1.22.tar.gz"
 
 [GAP_pkg_curlinterface]
-git-tree-sha1 = "6aa65bc7af7ec86f7b10e6f2aa50d4c1f084e066"
+git-tree-sha1 = "eba8cfad32fe8b7240bd5bf51cd5c011bafb6924"
 
     [[GAP_pkg_curlinterface.download]]
-    sha256 = "13c911293923626898e593ef6d0ef23e38d94860efc2586d43a8e30f7baca7f9"
-    url = "https://github.com/gap-packages/curlInterface/releases/download/v2.4.4/curlInterface-2.4.4.tar.gz"
+    sha256 = "26a08a3dc652b4a01125a6e87134364bf07a812cd0b7472683dff81d00454c4d"
+    url = "https://github.com/gap-packages/curlInterface/releases/download/v2.5.0/curlInterface-2.5.0.tar.gz"
     [[GAP_pkg_curlinterface.download]]
-    sha256 = "13c911293923626898e593ef6d0ef23e38d94860efc2586d43a8e30f7baca7f9"
-    url = "https://files.gap-system.org/pkg/curlInterface-2.4.4.tar.gz"
+    sha256 = "26a08a3dc652b4a01125a6e87134364bf07a812cd0b7472683dff81d00454c4d"
+    url = "https://files.gap-system.org/pkg/curlInterface-2.5.0.tar.gz"
 
 [GAP_pkg_cvec]
 git-tree-sha1 = "6e2220974a33401ad5c467e33d699265b468d6c8"
@@ -369,14 +369,14 @@ git-tree-sha1 = "cb3636b58b4585569c8802e8df38644d7c184398"
     url = "https://files.gap-system.org/pkg/digraphs-1.15.0.tar.gz"
 
 [GAP_pkg_edim]
-git-tree-sha1 = "af19036c239a2d3e28884dd13ea7a02d1e8adf89"
+git-tree-sha1 = "2df3b93197ae13602d1564a9844e008b325b18b5"
 
     [[GAP_pkg_edim.download]]
-    sha256 = "32ebc14df670205aa08a4f1cdf22ae59e5665009e0b34ec4f5efe422c83b6a42"
-    url = "https://www.math.rwth-aachen.de/~Frank.Luebeck/EDIM/EDIM-1.3.8.tar.gz"
+    sha256 = "1eefea6f698c8c7e5964c9ae7a5da75380b6d4583c88beb5320794e3337e52c5"
+    url = "https://www.math.rwth-aachen.de/~Frank.Luebeck/EDIM/EDIM-1.3.9.tar.gz"
     [[GAP_pkg_edim.download]]
-    sha256 = "32ebc14df670205aa08a4f1cdf22ae59e5665009e0b34ec4f5efe422c83b6a42"
-    url = "https://files.gap-system.org/pkg/EDIM-1.3.8.tar.gz"
+    sha256 = "1eefea6f698c8c7e5964c9ae7a5da75380b6d4583c88beb5320794e3337e52c5"
+    url = "https://files.gap-system.org/pkg/EDIM-1.3.9.tar.gz"
 
 [GAP_pkg_example]
 git-tree-sha1 = "7c67faf302e60dd420fa359cc15f7a5fcf214464"
@@ -409,34 +409,34 @@ git-tree-sha1 = "67999b449306aec55008bb6ea3c851e3a7d6b436"
     url = "https://files.gap-system.org/pkg/FactInt-1.7.0.tar.gz"
 
 [GAP_pkg_ferret]
-git-tree-sha1 = "c8b4c7111a20258a222f381461a1a4d32b398fbf"
+git-tree-sha1 = "244903a12b13c8d709b8e583986628801dbd8ac9"
 
     [[GAP_pkg_ferret.download]]
-    sha256 = "f444ac13a96c3f7f78757c6d5bfefe0e5385baabc1983599cb4d4b3b35882686"
-    url = "https://github.com/gap-packages/ferret/releases/download/v1.0.16/ferret-1.0.16.tar.gz"
+    sha256 = "44ab0d1ee1caf0e537dd81c0325e40d40c67081627212cc0fdf02b8d9556906e"
+    url = "https://github.com/gap-packages/ferret/releases/download/v1.0.17/ferret-1.0.17.tar.gz"
     [[GAP_pkg_ferret.download]]
-    sha256 = "f444ac13a96c3f7f78757c6d5bfefe0e5385baabc1983599cb4d4b3b35882686"
-    url = "https://files.gap-system.org/pkg/ferret-1.0.16.tar.gz"
+    sha256 = "44ab0d1ee1caf0e537dd81c0325e40d40c67081627212cc0fdf02b8d9556906e"
+    url = "https://files.gap-system.org/pkg/ferret-1.0.17.tar.gz"
 
 [GAP_pkg_fga]
-git-tree-sha1 = "cd44c5b7f477ac3969607e5ae9ed051020c5647c"
+git-tree-sha1 = "ce074ce573267774a020343b485493494c5545a4"
 
     [[GAP_pkg_fga.download]]
-    sha256 = "da426e208afbec533db2a5e3c5370756309b7735e4306d2ddf2bf35b5afb8592"
-    url = "https://github.com/gap-packages/fga/releases/download/v1.5.0/fga-1.5.0.tar.gz"
+    sha256 = "0c3d1298c8d009a1da9789ade2efa1bbb41c4ee7484e55d666e059d20650e0a5"
+    url = "https://github.com/gap-packages/fga/releases/download/v1.5.1/fga-1.5.1.tar.gz"
     [[GAP_pkg_fga.download]]
-    sha256 = "da426e208afbec533db2a5e3c5370756309b7735e4306d2ddf2bf35b5afb8592"
-    url = "https://files.gap-system.org/pkg/fga-1.5.0.tar.gz"
+    sha256 = "0c3d1298c8d009a1da9789ade2efa1bbb41c4ee7484e55d666e059d20650e0a5"
+    url = "https://files.gap-system.org/pkg/fga-1.5.1.tar.gz"
 
 [GAP_pkg_fining]
-git-tree-sha1 = "cfe83654260acb5f38ee25229dca3483787fe3c0"
+git-tree-sha1 = "44ed5525ae8052daa888a12ec2b83f4146975834"
 
     [[GAP_pkg_fining.download]]
-    sha256 = "844d76472a13458c508d76e185b275158d16ae89a26cc0fe795d7e3946e1c321"
-    url = "https://github.com/gap-packages/FinInG/releases/download/v1.5.6/fining-1.5.6.tar.gz"
+    sha256 = "75f2fe5183afeb62e98284b47069fb8ed62041ca04a64438f4c2e9538353bfb5"
+    url = "https://github.com/gap-packages/FinInG/releases/download/v1.5.7/fining-1.5.7.tar.gz"
     [[GAP_pkg_fining.download]]
-    sha256 = "844d76472a13458c508d76e185b275158d16ae89a26cc0fe795d7e3946e1c321"
-    url = "https://files.gap-system.org/pkg/fining-1.5.6.tar.gz"
+    sha256 = "75f2fe5183afeb62e98284b47069fb8ed62041ca04a64438f4c2e9538353bfb5"
+    url = "https://files.gap-system.org/pkg/fining-1.5.7.tar.gz"
 
 [GAP_pkg_float]
 git-tree-sha1 = "8246f3ec4dd235d5345e93a356b30f2aace74b5a"
@@ -459,14 +459,14 @@ git-tree-sha1 = "b76ddb78eeb85ec2ecc3b2e58298068f18f10ef3"
     url = "https://files.gap-system.org/pkg/format-1.4.5.tar.gz"
 
 [GAP_pkg_forms]
-git-tree-sha1 = "b5f1dac5d92ee18224a875ad92736999591fc3dc"
+git-tree-sha1 = "f17aa4a3d8af0e2a5fd1c61f3e8eaa5f19261869"
 
     [[GAP_pkg_forms.download]]
-    sha256 = "a5c823b0fc4d68f2bfbf9e30d4792ea501b413c7636596aae1be6407140f7e54"
-    url = "https://github.com/gap-packages/forms/releases/download/v1.3.0/forms-1.3.0.tar.gz"
+    sha256 = "2b0cf951902ee654704e4b77985a97eb0f0d4ac7d82c6d56e7c1a0c312f68515"
+    url = "https://github.com/gap-packages/forms/releases/download/v1.4.0/forms-1.4.0.tar.gz"
     [[GAP_pkg_forms.download]]
-    sha256 = "a5c823b0fc4d68f2bfbf9e30d4792ea501b413c7636596aae1be6407140f7e54"
-    url = "https://files.gap-system.org/pkg/forms-1.3.0.tar.gz"
+    sha256 = "2b0cf951902ee654704e4b77985a97eb0f0d4ac7d82c6d56e7c1a0c312f68515"
+    url = "https://files.gap-system.org/pkg/forms-1.4.0.tar.gz"
 
 [GAP_pkg_fplsa]
 git-tree-sha1 = "ec51ce34ee07b5e4dbb82104734e820b7060a9c8"
@@ -509,14 +509,14 @@ git-tree-sha1 = "fa0a3b3e047f1656df7de30ca42dc10bfa4ae5b5"
     url = "https://files.gap-system.org/pkg/fwtree-1.4.tar.gz"
 
 [GAP_pkg_gapdoc]
-git-tree-sha1 = "b48bc43492416cba88eb3066634c32e1d08005b3"
+git-tree-sha1 = "41f2f555262828239ac6518b7cae2275b166add5"
 
     [[GAP_pkg_gapdoc.download]]
-    sha256 = "058c83fee15ea99852cfe8171b468342008a10f5532c414d70ab18b246a02dee"
-    url = "https://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc/GAPDoc-1.6.10.tar.gz"
+    sha256 = "d6dd53dfc9c0a27637b999126b1708fa158d5c1e2f9509bc75452f8be0282c03"
+    url = "https://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc/GAPDoc-1.6.11.tar.gz"
     [[GAP_pkg_gapdoc.download]]
-    sha256 = "058c83fee15ea99852cfe8171b468342008a10f5532c414d70ab18b246a02dee"
-    url = "https://files.gap-system.org/pkg/GAPDoc-1.6.10.tar.gz"
+    sha256 = "d6dd53dfc9c0a27637b999126b1708fa158d5c1e2f9509bc75452f8be0282c03"
+    url = "https://files.gap-system.org/pkg/GAPDoc-1.6.11.tar.gz"
 
 [GAP_pkg_gauss]
 git-tree-sha1 = "fcfa50e415e0fba36c085e7a56ea687006ecd2fd"
@@ -539,34 +539,34 @@ git-tree-sha1 = "94b002634e8f06f50be1113a30d0c1e4ff070900"
     url = "https://files.gap-system.org/pkg/GaussForHomalg-2026.07-01.tar.gz"
 
 [GAP_pkg_gbnp]
-git-tree-sha1 = "52bd959fce1fc3c83ef346a6549001122519753e"
+git-tree-sha1 = "f977ee6e8589bbce4490b64576112a438751a8dc"
 
     [[GAP_pkg_gbnp.download]]
-    sha256 = "eb1f6d5eba80318ad88ac268d3f3b9e3affca05940f56cfaf6a31556e3a46056"
-    url = "https://github.com/gap-packages/gbnp/releases/download/v1.1.0/gbnp-1.1.0.tar.gz"
+    sha256 = "1c05caaec28a2c397285a5ceddf8192d6bd2e20a8a68f7123130b65bb568d0d3"
+    url = "https://github.com/gap-packages/gbnp/releases/download/v1.2.0/gbnp-1.2.0.tar.gz"
     [[GAP_pkg_gbnp.download]]
-    sha256 = "eb1f6d5eba80318ad88ac268d3f3b9e3affca05940f56cfaf6a31556e3a46056"
-    url = "https://files.gap-system.org/pkg/gbnp-1.1.0.tar.gz"
+    sha256 = "1c05caaec28a2c397285a5ceddf8192d6bd2e20a8a68f7123130b65bb568d0d3"
+    url = "https://files.gap-system.org/pkg/gbnp-1.2.0.tar.gz"
 
 [GAP_pkg_generalizedmorphismsforcap]
-git-tree-sha1 = "4012f3af1fe8544997111c7c368bdae7173a9669"
+git-tree-sha1 = "80e848de3ff9cd038506e3495cbdc32576445b63"
 
     [[GAP_pkg_generalizedmorphismsforcap.download]]
-    sha256 = "969a5842576b642adf470370d5ba196ec1a04997d3fb4fdf34e8a32f96a45a28"
-    url = "https://github.com/homalg-project/CAP_project/releases/download/GeneralizedMorphismsForCAP-2026.06-01/GeneralizedMorphismsForCAP-2026.06-01.tar.gz"
+    sha256 = "ce4ee4836b718ce95eb110279413adb2ab5bf4485c05dfa28230cac471041f3f"
+    url = "https://github.com/homalg-project/CAP_project/releases/download/GeneralizedMorphismsForCAP-2026.12-01/GeneralizedMorphismsForCAP-2026.12-01.tar.gz"
     [[GAP_pkg_generalizedmorphismsforcap.download]]
-    sha256 = "969a5842576b642adf470370d5ba196ec1a04997d3fb4fdf34e8a32f96a45a28"
-    url = "https://files.gap-system.org/pkg/GeneralizedMorphismsForCAP-2026.06-01.tar.gz"
+    sha256 = "ce4ee4836b718ce95eb110279413adb2ab5bf4485c05dfa28230cac471041f3f"
+    url = "https://files.gap-system.org/pkg/GeneralizedMorphismsForCAP-2026.12-01.tar.gz"
 
 [GAP_pkg_genss]
-git-tree-sha1 = "3e8d7b2964f1c0e74acb9e7163435d0e61ab30d2"
+git-tree-sha1 = "3982cf282883f1b66e7949f87c05768cbfc2ae6a"
 
     [[GAP_pkg_genss.download]]
-    sha256 = "5cefe73cf61521e9cc8786aac2001fc686cd5f513585c163cf1bf426fc5c4893"
-    url = "https://github.com/gap-packages/genss/releases/download/v1.6.10/genss-1.6.10.tar.gz"
+    sha256 = "9ad2766cd0b9bdb4658a61e29b067bb9dc902e75ef6fe057c1506de46d532be1"
+    url = "https://github.com/gap-packages/genss/releases/download/v1.7.0/genss-1.7.0.tar.gz"
     [[GAP_pkg_genss.download]]
-    sha256 = "5cefe73cf61521e9cc8786aac2001fc686cd5f513585c163cf1bf426fc5c4893"
-    url = "https://files.gap-system.org/pkg/genss-1.6.10.tar.gz"
+    sha256 = "9ad2766cd0b9bdb4658a61e29b067bb9dc902e75ef6fe057c1506de46d532be1"
+    url = "https://files.gap-system.org/pkg/genss-1.7.0.tar.gz"
 
 [GAP_pkg_gradedmodules]
 git-tree-sha1 = "8962273128e5daa8605906671cb5498a17a0c360"
@@ -599,24 +599,24 @@ git-tree-sha1 = "0a3a3c9045d93a83ad43e43fbb259595267fb5bf"
     url = "https://files.gap-system.org/pkg/grape-4.9.3.tar.gz"
 
 [GAP_pkg_groupoids]
-git-tree-sha1 = "6bd49a0574dd8cdcfd5560eb3d23079d923f0fd4"
+git-tree-sha1 = "51370427d86b40344900afb79850a30e6a4eeb23"
 
     [[GAP_pkg_groupoids.download]]
-    sha256 = "355f7777615773cd24ffd13e1c1fc20dcee52b76f9a9d90c75a8dcda189a53cf"
-    url = "https://github.com/gap-packages/groupoids/releases/download/v1.83/groupoids-1.83.tar.gz"
+    sha256 = "6c96c12543b70e8d65504199050d44c2953b93943e1feafce0ea22f108c9af22"
+    url = "https://github.com/gap-packages/groupoids/releases/download/v1.84/groupoids-1.84.tar.gz"
     [[GAP_pkg_groupoids.download]]
-    sha256 = "355f7777615773cd24ffd13e1c1fc20dcee52b76f9a9d90c75a8dcda189a53cf"
-    url = "https://files.gap-system.org/pkg/groupoids-1.83.tar.gz"
+    sha256 = "6c96c12543b70e8d65504199050d44c2953b93943e1feafce0ea22f108c9af22"
+    url = "https://files.gap-system.org/pkg/groupoids-1.84.tar.gz"
 
 [GAP_pkg_grpconst]
-git-tree-sha1 = "5cd1a9728ba4bf5830f6d2857d25598ba47c144b"
+git-tree-sha1 = "b481e2d837650846eabb8fa0fc94c1281499b027"
 
     [[GAP_pkg_grpconst.download]]
-    sha256 = "a103d5774d59ebdadb48aa479ca223819b3c76664437a830981f1066dd17fd27"
-    url = "https://github.com/gap-packages/grpconst/releases/download/v2.7.0/grpconst-2.7.0.tar.gz"
+    sha256 = "65eab75d895a10e6fa22af754390a198fdc5a5e1ea638c1828224bc37028c6e0"
+    url = "https://github.com/gap-packages/grpconst/releases/download/v2.7.1/grpconst-2.7.1.tar.gz"
     [[GAP_pkg_grpconst.download]]
-    sha256 = "a103d5774d59ebdadb48aa479ca223819b3c76664437a830981f1066dd17fd27"
-    url = "https://files.gap-system.org/pkg/grpconst-2.7.0.tar.gz"
+    sha256 = "65eab75d895a10e6fa22af754390a198fdc5a5e1ea638c1828224bc37028c6e0"
+    url = "https://files.gap-system.org/pkg/grpconst-2.7.1.tar.gz"
 
 [GAP_pkg_guarana]
 git-tree-sha1 = "47938b872e06b3da570811290abe41e65fff911b"
@@ -629,24 +629,24 @@ git-tree-sha1 = "47938b872e06b3da570811290abe41e65fff911b"
     url = "https://files.gap-system.org/pkg/guarana-0.96.4.tar.gz"
 
 [GAP_pkg_guava]
-git-tree-sha1 = "a56495c36355f2a9c3a5740f10d9d86f02adc875"
+git-tree-sha1 = "012d03cf196a29ab1fcd9c55853ca8b48da03b6c"
 
     [[GAP_pkg_guava.download]]
-    sha256 = "00c27b50a0969cc6f93db314009e67ae6e205d51a33e6864097dba5a65482fa3"
-    url = "https://github.com/gap-packages/guava/releases/download/v3.21/guava-3.21.tar.gz"
+    sha256 = "97f749d88a8fc72481f070e27260f5420583c003c71a2854bbc47d454d2f5ab2"
+    url = "https://github.com/gap-packages/guava/releases/download/v3.23/guava-3.23.tar.gz"
     [[GAP_pkg_guava.download]]
-    sha256 = "00c27b50a0969cc6f93db314009e67ae6e205d51a33e6864097dba5a65482fa3"
-    url = "https://files.gap-system.org/pkg/guava-3.21.tar.gz"
+    sha256 = "97f749d88a8fc72481f070e27260f5420583c003c71a2854bbc47d454d2f5ab2"
+    url = "https://files.gap-system.org/pkg/guava-3.23.tar.gz"
 
 [GAP_pkg_hap]
-git-tree-sha1 = "c877debcbb7e128be0361bb20b6d0e8aeacb119e"
+git-tree-sha1 = "0c75a0a8b7502b53e677bb98876803954fc2bd82"
 
     [[GAP_pkg_hap.download]]
-    sha256 = "6c619b42a9ace9fe2e8ec148c5da5f8d05421c42ca4f4d4c7b7b318cab85d2c7"
-    url = "https://github.com/gap-packages/hap/releases/download/v1.78/hap-1.78.tar.gz"
+    sha256 = "ab088bb9ea7d90178c370e2e8ec8bc6d18d65dc476921ecd820f4606c690a58c"
+    url = "https://github.com/gap-packages/hap/releases/download/v1.79/hap-1.79.tar.gz"
     [[GAP_pkg_hap.download]]
-    sha256 = "6c619b42a9ace9fe2e8ec148c5da5f8d05421c42ca4f4d4c7b7b318cab85d2c7"
-    url = "https://files.gap-system.org/pkg/hap-1.78.tar.gz"
+    sha256 = "ab088bb9ea7d90178c370e2e8ec8bc6d18d65dc476921ecd820f4606c690a58c"
+    url = "https://files.gap-system.org/pkg/hap-1.79.tar.gz"
 
 [GAP_pkg_hapcryst]
 git-tree-sha1 = "c8e03d27b628a2e4e067e11b562a438665cb08a1"
@@ -699,14 +699,24 @@ git-tree-sha1 = "2f3f1825578482cace069168a5e2013f85e93fdf"
     url = "https://files.gap-system.org/pkg/HomalgToCAS-2026.07-01.tar.gz"
 
 [GAP_pkg_ibnp]
-git-tree-sha1 = "07b1238b7d576e208b1155f63d357ce15a012fdb"
+git-tree-sha1 = "85ad8744ec706af8cba87b6e8617f3d620241dbe"
 
     [[GAP_pkg_ibnp.download]]
-    sha256 = "b874110657e633cb468ec74bfd9492d0e070d5e2063a19156a8781f9da6d56a5"
-    url = "https://github.com/gap-packages/ibnp/releases/download/v0.18/IBNP-0.18.tar.gz"
+    sha256 = "5f445534c04d04cd48a6178091a226dddc55e82b486c80beea97dd81bd0fba4b"
+    url = "https://github.com/gap-packages/ibnp/releases/download/v0.21/IBNP-0.21.tar.gz"
     [[GAP_pkg_ibnp.download]]
-    sha256 = "b874110657e633cb468ec74bfd9492d0e070d5e2063a19156a8781f9da6d56a5"
-    url = "https://files.gap-system.org/pkg/IBNP-0.18.tar.gz"
+    sha256 = "5f445534c04d04cd48a6178091a226dddc55e82b486c80beea97dd81bd0fba4b"
+    url = "https://files.gap-system.org/pkg/IBNP-0.21.tar.gz"
+
+[GAP_pkg_idp5]
+git-tree-sha1 = "def4211b6c3efc651ae3b0462c2d539f4d09d3aa"
+
+    [[GAP_pkg_idp5.download]]
+    sha256 = "016961f2e0f4698f01838d4320d80d49dcbfcdc1b77d8ab5e3ffe69471cb0b15"
+    url = "https://github.com/heikodietrich/idp5/releases/download/v1.0.0/idp5-1.0.0.tar.gz"
+    [[GAP_pkg_idp5.download]]
+    sha256 = "016961f2e0f4698f01838d4320d80d49dcbfcdc1b77d8ab5e3ffe69471cb0b15"
+    url = "https://files.gap-system.org/pkg/idp5-1.0.0.tar.gz"
 
 [GAP_pkg_idrel]
 git-tree-sha1 = "56a547b8284baef5123e1098eb03959c30f2407e"
@@ -729,14 +739,14 @@ git-tree-sha1 = "40261611966191a90005d1ece0a2b559f9cff406"
     url = "https://files.gap-system.org/pkg/images-1.4.2.tar.gz"
 
 [GAP_pkg_inducereduce]
-git-tree-sha1 = "8fc9b7e9fdbce8abbce32de2d23b90744ceeab27"
+git-tree-sha1 = "00bc7b1f19cee51c200f28d7e3882a507f14a053"
 
     [[GAP_pkg_inducereduce.download]]
-    sha256 = "8d662e8742540dff1ce7c8df2b928722723a3ffdd36006f3275bd3fb6b5721e4"
-    url = "https://github.com/gap-packages/InduceReduce/releases/download/v1.4/InduceReduce-1.4.tar.gz"
+    sha256 = "053e861b7d653bf7cd8f6785abb0e147ecbe6118f01759b26e0d1187c7bf1464"
+    url = "https://github.com/gap-packages/InduceReduce/releases/download/v1.5/InduceReduce-1.5.tar.gz"
     [[GAP_pkg_inducereduce.download]]
-    sha256 = "8d662e8742540dff1ce7c8df2b928722723a3ffdd36006f3275bd3fb6b5721e4"
-    url = "https://files.gap-system.org/pkg/InduceReduce-1.4.tar.gz"
+    sha256 = "053e861b7d653bf7cd8f6785abb0e147ecbe6118f01759b26e0d1187c7bf1464"
+    url = "https://files.gap-system.org/pkg/InduceReduce-1.5.tar.gz"
 
 [GAP_pkg_intpic]
 git-tree-sha1 = "d2f7b5f8b69b1f2f14b64fd61d86b744b039f5a6"
@@ -749,14 +759,14 @@ git-tree-sha1 = "d2f7b5f8b69b1f2f14b64fd61d86b744b039f5a6"
     url = "https://files.gap-system.org/pkg/IntPic-0.4.0.tar.gz"
 
 [GAP_pkg_io]
-git-tree-sha1 = "7720cdbca4b823deacb940529c55206fa1d683fb"
+git-tree-sha1 = "5cd73281e3ee362618ea1d5a75b269fb5df484bd"
 
     [[GAP_pkg_io.download]]
-    sha256 = "3580922c279eb3a91b6d946c119635a81783b812f0a2d9d461128437cc4b860e"
-    url = "https://github.com/gap-packages/io/releases/download/v4.10.0/io-4.10.0.tar.gz"
+    sha256 = "0efcceaecd803d3c6b8eb49ada017811102a077f25b011e5eca75f3b8d43db8e"
+    url = "https://github.com/gap-packages/io/releases/download/v4.11.1/io-4.11.1.tar.gz"
     [[GAP_pkg_io.download]]
-    sha256 = "3580922c279eb3a91b6d946c119635a81783b812f0a2d9d461128437cc4b860e"
-    url = "https://files.gap-system.org/pkg/io-4.10.0.tar.gz"
+    sha256 = "0efcceaecd803d3c6b8eb49ada017811102a077f25b011e5eca75f3b8d43db8e"
+    url = "https://files.gap-system.org/pkg/io-4.11.1.tar.gz"
 
 [GAP_pkg_io_forhomalg]
 git-tree-sha1 = "bdddbabf543853b3902f883c1dd9d94d3b768785"
@@ -769,14 +779,14 @@ git-tree-sha1 = "bdddbabf543853b3902f883c1dd9d94d3b768785"
     url = "https://files.gap-system.org/pkg/IO_ForHomalg-2026.07-01.tar.gz"
 
 [GAP_pkg_irredsol]
-git-tree-sha1 = "89e9e2eeca8499a9899be8d0a6dcb940ebda233a"
+git-tree-sha1 = "1d2713ead38366695cc1c466a0627bc3826ba3f5"
 
     [[GAP_pkg_irredsol.download]]
-    sha256 = "16b901e6a0c648b7a1834a898a989f313cd855ca685c85c8322c4ae15e0447a1"
-    url = "https://github.com/bh11/irredsol/releases/download/IRREDSOL-1.4.6/irredsol-1.4.6.tar.gz"
+    sha256 = "a606058ae9dcf2cf169691d3b7e626234ddf19e633d203b119aea9e59d35b220"
+    url = "https://github.com/bh11/irredsol/releases/download/IRREDSOL-1.4.7/irredsol-1.4.7.tar.gz"
     [[GAP_pkg_irredsol.download]]
-    sha256 = "16b901e6a0c648b7a1834a898a989f313cd855ca685c85c8322c4ae15e0447a1"
-    url = "https://files.gap-system.org/pkg/irredsol-1.4.6.tar.gz"
+    sha256 = "a606058ae9dcf2cf169691d3b7e626234ddf19e633d203b119aea9e59d35b220"
+    url = "https://files.gap-system.org/pkg/irredsol-1.4.7.tar.gz"
 
 [GAP_pkg_itc]
 git-tree-sha1 = "dba572f45d162daa9e0f1137b520eca1e73565d9"
@@ -789,14 +799,14 @@ git-tree-sha1 = "dba572f45d162daa9e0f1137b520eca1e73565d9"
     url = "https://files.gap-system.org/pkg/itc-1.5.1.tar.gz"
 
 [GAP_pkg_json]
-git-tree-sha1 = "830174b92dd3779a37482fe655ad1bfb4f7f4ebc"
+git-tree-sha1 = "4f5d7482918f518088080c9dce4146c93bdd14ef"
 
     [[GAP_pkg_json.download]]
-    sha256 = "ce49399f5f5dc4caf95213f5dd7ec09988f2ae93364817e88ff075a09a22826a"
-    url = "https://github.com/gap-packages/json/releases/download/v2.4.0/json-2.4.0.tar.gz"
+    sha256 = "8be90851eaa3e294fec988214ed45f49ba60877db92c14a982c703c274a686ac"
+    url = "https://github.com/gap-packages/json/releases/download/v3.0.0/json-3.0.0.tar.gz"
     [[GAP_pkg_json.download]]
-    sha256 = "ce49399f5f5dc4caf95213f5dd7ec09988f2ae93364817e88ff075a09a22826a"
-    url = "https://files.gap-system.org/pkg/json-2.4.0.tar.gz"
+    sha256 = "8be90851eaa3e294fec988214ed45f49ba60877db92c14a982c703c274a686ac"
+    url = "https://files.gap-system.org/pkg/json-3.0.0.tar.gz"
 
 [GAP_pkg_jupyterkernel]
 git-tree-sha1 = "ed5d591e2b8dd350f366b1b9f51ff1560328ae74"
@@ -809,34 +819,34 @@ git-tree-sha1 = "ed5d591e2b8dd350f366b1b9f51ff1560328ae74"
     url = "https://files.gap-system.org/pkg/JupyterKernel-1.5.1.tar.gz"
 
 [GAP_pkg_jupyterviz]
-git-tree-sha1 = "a75bfef9b41abb362e8b6875d0c8b71b4ebf43ae"
+git-tree-sha1 = "7af2a513bc9b80f8152fb06ba52cf1384feba5d1"
 
     [[GAP_pkg_jupyterviz.download]]
-    sha256 = "e9cb319ad599643259b8e8bb680a8a293fb29db2aff2b27cd8c358351b4d00f1"
-    url = "https://github.com/nathancarter/jupyterviz/releases/download/v1.5.6/jupyterviz-1.5.6.tar.gz"
+    sha256 = "234a8c4839eee9b5b8f48e5f28d228a4d3e4452ecd7b09112e0d44388be439cc"
+    url = "https://github.com/gap-packages/jupyterviz/releases/download/v1.5.7/jupyterviz-1.5.7.tar.gz"
     [[GAP_pkg_jupyterviz.download]]
-    sha256 = "e9cb319ad599643259b8e8bb680a8a293fb29db2aff2b27cd8c358351b4d00f1"
-    url = "https://files.gap-system.org/pkg/jupyterviz-1.5.6.tar.gz"
+    sha256 = "234a8c4839eee9b5b8f48e5f28d228a4d3e4452ecd7b09112e0d44388be439cc"
+    url = "https://files.gap-system.org/pkg/jupyterviz-1.5.7.tar.gz"
 
 [GAP_pkg_kan]
-git-tree-sha1 = "73e8b1e82d81fa4ddc0d654a2cdc53e592e4d35a"
+git-tree-sha1 = "af99ad0351b7b34226ec653fb4fa4549be55ccec"
 
     [[GAP_pkg_kan.download]]
-    sha256 = "45ae9ae7c11fa200bf4538636f2ba71e9e7065d3e040ce49c8eea2ed7339421b"
-    url = "https://github.com/gap-packages/kan/releases/download/v1.37/kan-1.37.tar.gz"
+    sha256 = "a58477c6ad9de071a210612c6ff948587c754c7a4b6e3385397ed65dccb0433b"
+    url = "https://github.com/gap-packages/kan/releases/download/v1.38/kan-1.38.tar.gz"
     [[GAP_pkg_kan.download]]
-    sha256 = "45ae9ae7c11fa200bf4538636f2ba71e9e7065d3e040ce49c8eea2ed7339421b"
-    url = "https://files.gap-system.org/pkg/kan-1.37.tar.gz"
+    sha256 = "a58477c6ad9de071a210612c6ff948587c754c7a4b6e3385397ed65dccb0433b"
+    url = "https://files.gap-system.org/pkg/kan-1.38.tar.gz"
 
 [GAP_pkg_kbmag]
-git-tree-sha1 = "807d1fcd65141a833aa024167f28556de55606a7"
+git-tree-sha1 = "b292ec9fa4336c41003983290789c7ffe306b92f"
 
     [[GAP_pkg_kbmag.download]]
-    sha256 = "de28d1dcaabbca77561ab74a0a66588358938e58ad4dcadb1a8e479e36c7228a"
-    url = "https://github.com/gap-packages/kbmag/releases/download/v1.6.0/kbmag-1.6.0.tar.gz"
+    sha256 = "dd67844aec6c37aa48d42699d03f415bd80fab012d2002f966adeff2ee439c13"
+    url = "https://github.com/gap-packages/kbmag/releases/download/v1.6.1/kbmag-1.6.1.tar.gz"
     [[GAP_pkg_kbmag.download]]
-    sha256 = "de28d1dcaabbca77561ab74a0a66588358938e58ad4dcadb1a8e479e36c7228a"
-    url = "https://files.gap-system.org/pkg/kbmag-1.6.0.tar.gz"
+    sha256 = "dd67844aec6c37aa48d42699d03f415bd80fab012d2002f966adeff2ee439c13"
+    url = "https://files.gap-system.org/pkg/kbmag-1.6.1.tar.gz"
 
 [GAP_pkg_laguna]
 git-tree-sha1 = "8256a32304923b9bdbe9b6cb11adee1364177109"
@@ -879,14 +889,14 @@ git-tree-sha1 = "56034fd3340466c0a8c79f472b52f463757c1cdb"
     url = "https://files.gap-system.org/pkg/liering-2.4.2.tar.gz"
 
 [GAP_pkg_linearalgebraforcap]
-git-tree-sha1 = "3eb5a09f2fae6d2d520a6726d6a30f53fedb9160"
+git-tree-sha1 = "41ed4dffa731cb2ef6c006333da3d7d55a6dbfa0"
 
     [[GAP_pkg_linearalgebraforcap.download]]
-    sha256 = "6192fc46bbf45dccd0394d7996d3fc34b5577cde9837874591b8cfd6cb51db4b"
-    url = "https://github.com/homalg-project/CAP_project/releases/download/LinearAlgebraForCAP-2026.06-02/LinearAlgebraForCAP-2026.06-02.tar.gz"
+    sha256 = "9ff67cae7c27cc066d63119cc5c8cc17ed8a02e6a95052aec223183561c811ab"
+    url = "https://github.com/homalg-project/CAP_project/releases/download/LinearAlgebraForCAP-2026.12-01/LinearAlgebraForCAP-2026.12-01.tar.gz"
     [[GAP_pkg_linearalgebraforcap.download]]
-    sha256 = "6192fc46bbf45dccd0394d7996d3fc34b5577cde9837874591b8cfd6cb51db4b"
-    url = "https://files.gap-system.org/pkg/LinearAlgebraForCAP-2026.06-02.tar.gz"
+    sha256 = "9ff67cae7c27cc066d63119cc5c8cc17ed8a02e6a95052aec223183561c811ab"
+    url = "https://files.gap-system.org/pkg/LinearAlgebraForCAP-2026.12-01.tar.gz"
 
 [GAP_pkg_lins]
 git-tree-sha1 = "ecf184ab819e5666ea9c8c6158d0961d38835fbb"
@@ -979,34 +989,34 @@ git-tree-sha1 = "1bac92e7b821596aa4911e91a5374f7647f2afe7"
     url = "https://files.gap-system.org/pkg/MatricesForHomalg-2026.04-01.tar.gz"
 
 [GAP_pkg_modisom]
-git-tree-sha1 = "ccef96bdcea3c8e036dc8d5edae1bc82a2bee7cb"
+git-tree-sha1 = "af7b60a827036e9a48efa1cd3e352fba8cbf42e4"
 
     [[GAP_pkg_modisom.download]]
-    sha256 = "02456f9e8a51f0f1c01ab5aa9b835b9f8fb63211e8135d167ce2461a23fa3351"
-    url = "https://github.com/gap-packages/modisom/releases/download/v3.1.0/modisom-3.1.0.tar.gz"
+    sha256 = "ada34b1b636ac63dfced7c4dfcb3b967bd04143e3d9436272d8865eb0ae1c2bc"
+    url = "https://github.com/gap-packages/modisom/releases/download/v3.2.0/modisom-3.2.0.tar.gz"
     [[GAP_pkg_modisom.download]]
-    sha256 = "02456f9e8a51f0f1c01ab5aa9b835b9f8fb63211e8135d167ce2461a23fa3351"
-    url = "https://files.gap-system.org/pkg/modisom-3.1.0.tar.gz"
+    sha256 = "ada34b1b636ac63dfced7c4dfcb3b967bd04143e3d9436272d8865eb0ae1c2bc"
+    url = "https://files.gap-system.org/pkg/modisom-3.2.0.tar.gz"
 
 [GAP_pkg_modulargroup]
-git-tree-sha1 = "a860f0801d3abff8ccd5031989a0c1220e566003"
+git-tree-sha1 = "031a4a8bdebdc4bbccfa573eed1e5b931fc2ee4c"
 
     [[GAP_pkg_modulargroup.download]]
-    sha256 = "9e99ac167cf84554179df4be1fe8e634fd00089ebf78851dd4c39055c2ee42fd"
-    url = "https://github.com/ag-weitze-schmithusen/ModularGroup/releases/download/v2.0.3/ModularGroup-2.0.3.tar.gz"
+    sha256 = "6b72c234a5371acf22225c65d14477cfbb1dc27465c9177064cd383b0b5f2936"
+    url = "https://github.com/ag-weitze-schmithusen/ModularGroup/releases/download/v2.1.0/ModularGroup-2.1.0.tar.gz"
     [[GAP_pkg_modulargroup.download]]
-    sha256 = "9e99ac167cf84554179df4be1fe8e634fd00089ebf78851dd4c39055c2ee42fd"
-    url = "https://files.gap-system.org/pkg/ModularGroup-2.0.3.tar.gz"
+    sha256 = "6b72c234a5371acf22225c65d14477cfbb1dc27465c9177064cd383b0b5f2936"
+    url = "https://files.gap-system.org/pkg/ModularGroup-2.1.0.tar.gz"
 
 [GAP_pkg_modulepresentationsforcap]
-git-tree-sha1 = "72ebaae82ef67b639294ae56c9b571f634171ce4"
+git-tree-sha1 = "1d740989c1eb10f344fa438a5763053ed1c413e2"
 
     [[GAP_pkg_modulepresentationsforcap.download]]
-    sha256 = "83bd6326ec75f6d66b48437b639610f3f3d369dbb9978a6f673f9f92fa57d41a"
-    url = "https://github.com/homalg-project/CAP_project/releases/download/ModulePresentationsForCAP-2026.06-01/ModulePresentationsForCAP-2026.06-01.tar.gz"
+    sha256 = "faa287dd035daebd09b4c11f45347e909699e13eb9645b1969a6d035612992ec"
+    url = "https://github.com/homalg-project/CAP_project/releases/download/ModulePresentationsForCAP-2026.12-01/ModulePresentationsForCAP-2026.12-01.tar.gz"
     [[GAP_pkg_modulepresentationsforcap.download]]
-    sha256 = "83bd6326ec75f6d66b48437b639610f3f3d369dbb9978a6f673f9f92fa57d41a"
-    url = "https://files.gap-system.org/pkg/ModulePresentationsForCAP-2026.06-01.tar.gz"
+    sha256 = "faa287dd035daebd09b4c11f45347e909699e13eb9645b1969a6d035612992ec"
+    url = "https://files.gap-system.org/pkg/ModulePresentationsForCAP-2026.12-01.tar.gz"
 
 [GAP_pkg_modules]
 git-tree-sha1 = "2d2706108f2a2e82d4640006debdfa2cdea36073"
@@ -1019,14 +1029,14 @@ git-tree-sha1 = "2d2706108f2a2e82d4640006debdfa2cdea36073"
     url = "https://files.gap-system.org/pkg/Modules-2026.04-01.tar.gz"
 
 [GAP_pkg_monoidalcategories]
-git-tree-sha1 = "fa4b9099053b14cabea491ead5fd2b7d586c7fd9"
+git-tree-sha1 = "d23cb0a324bf40b7af8bcb916c1f7848ed75ae65"
 
     [[GAP_pkg_monoidalcategories.download]]
-    sha256 = "875afe2a82f9820d2b5fef3e097724e9f94f68801ba8b68032915c80bf2ec8fe"
-    url = "https://github.com/homalg-project/CAP_project/releases/download/MonoidalCategories-2026.08-02/MonoidalCategories-2026.08-02.tar.gz"
+    sha256 = "cd013cea3221b4eb1f998d578969847470969676a02f5021c360db0ed9a38c1b"
+    url = "https://github.com/homalg-project/CAP_project/releases/download/MonoidalCategories-2026.12-01/MonoidalCategories-2026.12-01.tar.gz"
     [[GAP_pkg_monoidalcategories.download]]
-    sha256 = "875afe2a82f9820d2b5fef3e097724e9f94f68801ba8b68032915c80bf2ec8fe"
-    url = "https://files.gap-system.org/pkg/MonoidalCategories-2026.08-02.tar.gz"
+    sha256 = "cd013cea3221b4eb1f998d578969847470969676a02f5021c360db0ed9a38c1b"
+    url = "https://files.gap-system.org/pkg/MonoidalCategories-2026.12-01.tar.gz"
 
 [GAP_pkg_nconvex]
 git-tree-sha1 = "47cb351b2d037803e455eff5224f9fb1bcb30421"
@@ -1079,74 +1089,74 @@ git-tree-sha1 = "f8142ce608f27c2c49bf0d711b3ba2f623c8720d"
     url = "https://files.gap-system.org/pkg/NormalizInterface-1.5.1.tar.gz"
 
 [GAP_pkg_nq]
-git-tree-sha1 = "224c55c065fa3ecfc9c8159a44c1c20a02a29952"
+git-tree-sha1 = "46e59c75bf9729afc02630d72a41aef7bf070172"
 
     [[GAP_pkg_nq.download]]
-    sha256 = "6a8ad97023d90564d789be55b12bbc68d26a3714126f46bc75b415eec8f0f406"
-    url = "https://github.com/gap-packages/nq/releases/download/v2.5.11/nq-2.5.11.tar.gz"
+    sha256 = "f860dfd2fcaddb392d2bf76f41627f0f5f353718c6c6f5861780fd053da94dbd"
+    url = "https://github.com/gap-packages/nq/releases/download/v2.6.1/nq-2.6.1.tar.gz"
     [[GAP_pkg_nq.download]]
-    sha256 = "6a8ad97023d90564d789be55b12bbc68d26a3714126f46bc75b415eec8f0f406"
-    url = "https://files.gap-system.org/pkg/nq-2.5.11.tar.gz"
+    sha256 = "f860dfd2fcaddb392d2bf76f41627f0f5f353718c6c6f5861780fd053da94dbd"
+    url = "https://files.gap-system.org/pkg/nq-2.6.1.tar.gz"
 
 [GAP_pkg_numericalsgps]
-git-tree-sha1 = "7083b299466acc2fd79356ac8f9ca0971f7566fa"
+git-tree-sha1 = "4b4d00a75d3633707efe39f91845aa0dbedc86da"
 
     [[GAP_pkg_numericalsgps.download]]
-    sha256 = "a28bdea0c129c9aa9b302ee57fa51612c4e343a249775551133cb5a32a68cea1"
-    url = "https://github.com/gap-packages/numericalsgps/releases/download/v1.4.0/NumericalSgps-1.4.0.tar.gz"
+    sha256 = "5175bb74912210f7f1720af5a2d6a7f7600749e5281fa0438be7c8b72bd212d6"
+    url = "https://github.com/gap-packages/numericalsgps/releases/download/v1.5.0/NumericalSgps-1.5.0.tar.gz"
     [[GAP_pkg_numericalsgps.download]]
-    sha256 = "a28bdea0c129c9aa9b302ee57fa51612c4e343a249775551133cb5a32a68cea1"
-    url = "https://files.gap-system.org/pkg/NumericalSgps-1.4.0.tar.gz"
+    sha256 = "5175bb74912210f7f1720af5a2d6a7f7600749e5281fa0438be7c8b72bd212d6"
+    url = "https://files.gap-system.org/pkg/NumericalSgps-1.5.0.tar.gz"
 
 [GAP_pkg_openmath]
-git-tree-sha1 = "8ab9020ca61482f5c7a762a23b26cef66d9d02b3"
+git-tree-sha1 = "3d50aae908949405efe1e095b24fad2864211af3"
 
     [[GAP_pkg_openmath.download]]
-    sha256 = "c9b0087aad6a4dce8c52bd0454e618eb94c00e9ed48bf7d09c6e91862c062e3d"
-    url = "https://github.com/gap-packages/openmath/releases/download/v11.5.5/OpenMath-11.5.5.tar.gz"
+    sha256 = "d7fa88855515769d8ece8f6715c407a61963336a1c682d9765c99bfc4367a187"
+    url = "https://github.com/gap-packages/openmath/releases/download/v11.5.6/OpenMath-11.5.6.tar.gz"
     [[GAP_pkg_openmath.download]]
-    sha256 = "c9b0087aad6a4dce8c52bd0454e618eb94c00e9ed48bf7d09c6e91862c062e3d"
-    url = "https://files.gap-system.org/pkg/OpenMath-11.5.5.tar.gz"
+    sha256 = "d7fa88855515769d8ece8f6715c407a61963336a1c682d9765c99bfc4367a187"
+    url = "https://files.gap-system.org/pkg/OpenMath-11.5.6.tar.gz"
 
 [GAP_pkg_orb]
-git-tree-sha1 = "4bdb5dd85e10481f8d0e6f54f751df536c150240"
+git-tree-sha1 = "b2d01b288d8a3bad15f3cb2fbeceaefff8a3d453"
 
     [[GAP_pkg_orb.download]]
-    sha256 = "73911bab4b31ae0f1771e76c1e3b9389100c6ede4ad27f27724cd4dc1239cb28"
-    url = "https://github.com/gap-packages/orb/releases/download/v5.1.0/orb-5.1.0.tar.gz"
+    sha256 = "0aad7ffe138b0843dcff4732ec3f71303284edcb55cbb847f0a6b4e1d3235866"
+    url = "https://github.com/gap-packages/orb/releases/download/v5.1.1/orb-5.1.1.tar.gz"
     [[GAP_pkg_orb.download]]
-    sha256 = "73911bab4b31ae0f1771e76c1e3b9389100c6ede4ad27f27724cd4dc1239cb28"
-    url = "https://files.gap-system.org/pkg/orb-5.1.0.tar.gz"
+    sha256 = "0aad7ffe138b0843dcff4732ec3f71303284edcb55cbb847f0a6b4e1d3235866"
+    url = "https://files.gap-system.org/pkg/orb-5.1.1.tar.gz"
 
 [GAP_pkg_origami]
-git-tree-sha1 = "3ca852f13107f454f9c31cef272243d374683632"
+git-tree-sha1 = "8d3a5e8f0acc88cbdfe850e72a9bc41df92f4893"
 
     [[GAP_pkg_origami.download]]
-    sha256 = "946a64d3b2dfee4aa4f421577a90e0842372e2f69ac0ed932723aa0b1a884ded"
-    url = "https://github.com/AG-Weitze-Schmithusen/Origami/releases/download/v2.0.4/Origami-2.0.4.tar.gz"
+    sha256 = "bb6b758cdda3805451e61c130f21caff12f63e56f376fa1043b5a0d810fe20f0"
+    url = "https://github.com/AG-Weitze-Schmithusen/Origami/releases/download/v2.0.6/Origami-2.0.6.tar.gz"
     [[GAP_pkg_origami.download]]
-    sha256 = "946a64d3b2dfee4aa4f421577a90e0842372e2f69ac0ed932723aa0b1a884ded"
-    url = "https://files.gap-system.org/pkg/Origami-2.0.4.tar.gz"
+    sha256 = "bb6b758cdda3805451e61c130f21caff12f63e56f376fa1043b5a0d810fe20f0"
+    url = "https://files.gap-system.org/pkg/Origami-2.0.6.tar.gz"
 
 [GAP_pkg_packagemaker]
-git-tree-sha1 = "726607ed2d97212f9b5039fcce458fe52fcf84a8"
+git-tree-sha1 = "87966cf6c1b16a281e3ab842b64142ecfa68e203"
 
     [[GAP_pkg_packagemaker.download]]
-    sha256 = "3023506e25e4f484a9532665fcdfd484729c6b97743d56b5719e0279b5bcd97f"
-    url = "https://github.com/gap-packages/PackageMaker/releases/download/v1.0.2/PackageMaker-1.0.2.tar.gz"
+    sha256 = "368603370f8d7cfbcdaa975be6fa52664d3be904a7ff76abe22a4fa8a21babd3"
+    url = "https://github.com/gap-packages/PackageMaker/releases/download/v1.1.1/PackageMaker-1.1.1.tar.gz"
     [[GAP_pkg_packagemaker.download]]
-    sha256 = "3023506e25e4f484a9532665fcdfd484729c6b97743d56b5719e0279b5bcd97f"
-    url = "https://files.gap-system.org/pkg/PackageMaker-1.0.2.tar.gz"
+    sha256 = "368603370f8d7cfbcdaa975be6fa52664d3be904a7ff76abe22a4fa8a21babd3"
+    url = "https://files.gap-system.org/pkg/PackageMaker-1.1.1.tar.gz"
 
 [GAP_pkg_packagemanager]
-git-tree-sha1 = "65a0217c485e701537d1aa60cf8a90fb69f626ac"
+git-tree-sha1 = "4336e4cdcafc7c9d8c5c4f39794544f59ab2e0d0"
 
     [[GAP_pkg_packagemanager.download]]
-    sha256 = "f1ee46655ad6befdf4821e4b19d754d99ff7532a6badb26f427833fbd0651638"
-    url = "https://github.com/gap-packages/PackageManager/releases/download/v1.6.4/PackageManager-1.6.4.tar.gz"
+    sha256 = "34e95a4167da47ce5902d4d8f2d4796e29caf01d56abfd311913456d42f6ddd9"
+    url = "https://github.com/gap-packages/PackageManager/releases/download/v2.0.0/PackageManager-2.0.0.tar.gz"
     [[GAP_pkg_packagemanager.download]]
-    sha256 = "f1ee46655ad6befdf4821e4b19d754d99ff7532a6badb26f427833fbd0651638"
-    url = "https://files.gap-system.org/pkg/PackageManager-1.6.4.tar.gz"
+    sha256 = "34e95a4167da47ce5902d4d8f2d4796e29caf01d56abfd311913456d42f6ddd9"
+    url = "https://files.gap-system.org/pkg/PackageManager-2.0.0.tar.gz"
 
 [GAP_pkg_patternclass]
 git-tree-sha1 = "fee90f5d2b6a3b57ab2a64a9da71bfc9b59d57ae"
@@ -1189,34 +1199,34 @@ git-tree-sha1 = "3cd9bfa2fecf4ef32613f461ac7400de59d5e3ea"
     url = "https://files.gap-system.org/pkg/polenta-1.3.11.tar.gz"
 
 [GAP_pkg_polycyclic]
-git-tree-sha1 = "3ae0f278e7d000d631d7b4477002b619e067de2f"
+git-tree-sha1 = "f4367424d6311a5eab0baf3a370f97d7ec0dbb10"
 
     [[GAP_pkg_polycyclic.download]]
-    sha256 = "334416c8aeb8bcd0a2b58b16cba590ea26fa8d54d275a0bdcf5999b889c13317"
-    url = "https://github.com/gap-packages/polycyclic/releases/download/v2.18/polycyclic-2.18.tar.gz"
+    sha256 = "b81ba545acd696eae2ed9ddaee91a08cc0f94f90852e55196389ccbf19419a0d"
+    url = "https://github.com/gap-packages/polycyclic/releases/download/v2.19/polycyclic-2.19.tar.gz"
     [[GAP_pkg_polycyclic.download]]
-    sha256 = "334416c8aeb8bcd0a2b58b16cba590ea26fa8d54d275a0bdcf5999b889c13317"
-    url = "https://files.gap-system.org/pkg/polycyclic-2.18.tar.gz"
+    sha256 = "b81ba545acd696eae2ed9ddaee91a08cc0f94f90852e55196389ccbf19419a0d"
+    url = "https://files.gap-system.org/pkg/polycyclic-2.19.tar.gz"
 
 [GAP_pkg_polymaking]
-git-tree-sha1 = "afb0d5d4bc214b8d2775100b22769a34ff0d5f44"
+git-tree-sha1 = "378e7b3d37fcbaa75d91946a3ee43e69d379332a"
 
     [[GAP_pkg_polymaking.download]]
-    sha256 = "2f006c427a9443b58c16a8441405261a86b951a7e2e5854ea4fa348946342604"
-    url = "https://github.com/gap-packages/polymaking/releases/download/v0.8.9/polymaking-0.8.9.tar.gz"
+    sha256 = "9a0b21f178ed4dab06a5ec14611d9fac96da696b8267c46c929c9fbe13aba3ee"
+    url = "https://github.com/gap-packages/polymaking/releases/download/v0.9.0/polymaking-0.9.0.tar.gz"
     [[GAP_pkg_polymaking.download]]
-    sha256 = "2f006c427a9443b58c16a8441405261a86b951a7e2e5854ea4fa348946342604"
-    url = "https://files.gap-system.org/pkg/polymaking-0.8.9.tar.gz"
+    sha256 = "9a0b21f178ed4dab06a5ec14611d9fac96da696b8267c46c929c9fbe13aba3ee"
+    url = "https://files.gap-system.org/pkg/polymaking-0.9.0.tar.gz"
 
 [GAP_pkg_primgrp]
-git-tree-sha1 = "d881e5ec20e69a4d1ad8e02231f73775bdfecf53"
+git-tree-sha1 = "c5def6ab1bd91ed626a7c89c60a948c61af81b36"
 
     [[GAP_pkg_primgrp.download]]
-    sha256 = "2e733c10dbe7a904aac8eb8dd2c2cf1de2ecf7476b7d0fbf763866f22f489979"
-    url = "https://github.com/gap-packages/primgrp/releases/download/v4.0.3/primgrp-4.0.3.tar.gz"
+    sha256 = "6282136912d64980328334e4244e935fd7397890d3726ec50056db1040eeca7f"
+    url = "https://github.com/gap-packages/primgrp/releases/download/v5.0.1/primgrp-5.0.1.tar.gz"
     [[GAP_pkg_primgrp.download]]
-    sha256 = "2e733c10dbe7a904aac8eb8dd2c2cf1de2ecf7476b7d0fbf763866f22f489979"
-    url = "https://files.gap-system.org/pkg/primgrp-4.0.3.tar.gz"
+    sha256 = "6282136912d64980328334e4244e935fd7397890d3726ec50056db1040eeca7f"
+    url = "https://files.gap-system.org/pkg/primgrp-5.0.1.tar.gz"
 
 [GAP_pkg_profiling]
 git-tree-sha1 = "7a210190bdbfce4d12f782f631a50c3e3e5f6b45"
@@ -1239,14 +1249,14 @@ git-tree-sha1 = "66dad973613335b11dfec4dba479214d101628af"
     url = "https://files.gap-system.org/pkg/qdistrnd-0.9.5.tar.gz"
 
 [GAP_pkg_qpa]
-git-tree-sha1 = "2621571b7d28a0075e934f88c2748f0597cc7f89"
+git-tree-sha1 = "29191b4f7772c58da035b2d1e35cd97a081b6083"
 
     [[GAP_pkg_qpa.download]]
-    sha256 = "3a7ca91caf55f1f4a5596f73f82f8b89df3c9e6140358a027a960795e4641ca7"
-    url = "https://github.com/gap-packages/qpa/releases/download/v1.37/qpa-1.37.tar.gz"
+    sha256 = "6fb3e7dffef764a5fb28da7aea0608909d3de222375e6eea15b833f80c93c756"
+    url = "https://github.com/gap-packages/qpa/releases/download/v1.38/qpa-1.38.tar.gz"
     [[GAP_pkg_qpa.download]]
-    sha256 = "3a7ca91caf55f1f4a5596f73f82f8b89df3c9e6140358a027a960795e4641ca7"
-    url = "https://files.gap-system.org/pkg/qpa-1.37.tar.gz"
+    sha256 = "6fb3e7dffef764a5fb28da7aea0608909d3de222375e6eea15b833f80c93c756"
+    url = "https://files.gap-system.org/pkg/qpa-1.38.tar.gz"
 
 [GAP_pkg_quagroup]
 git-tree-sha1 = "6c4a251583335b1cc94974a81e8eeeccc9ab54f2"
@@ -1269,64 +1279,64 @@ git-tree-sha1 = "17f3922efbf8a6edce6dbbf45c285b78ba5f873a"
     url = "https://files.gap-system.org/pkg/radiroot-2.10.tar.gz"
 
 [GAP_pkg_rcwa]
-git-tree-sha1 = "6fda7d9371fad1f7e08aec5a7bce262383ee837c"
+git-tree-sha1 = "bb570e2bd7af024c98e7a518cefe0155b48182da"
 
     [[GAP_pkg_rcwa.download]]
-    sha256 = "4a3fa1e9662973257d9461d55e137b0f866a54d7e133a5bba2a343276495e80f"
-    url = "https://github.com/gap-packages/rcwa/releases/download/v4.10.0/rcwa-4.10.0.tar.gz"
+    sha256 = "3df9b5fb7a5c6f992ad2f4d588adb37a85f1967d5b8252caf7b5030b6b19b464"
+    url = "https://github.com/gap-packages/rcwa/releases/download/v4.10.2/rcwa-4.10.2.tar.gz"
     [[GAP_pkg_rcwa.download]]
-    sha256 = "4a3fa1e9662973257d9461d55e137b0f866a54d7e133a5bba2a343276495e80f"
-    url = "https://files.gap-system.org/pkg/rcwa-4.10.0.tar.gz"
+    sha256 = "3df9b5fb7a5c6f992ad2f4d588adb37a85f1967d5b8252caf7b5030b6b19b464"
+    url = "https://files.gap-system.org/pkg/rcwa-4.10.2.tar.gz"
 
 [GAP_pkg_rds]
-git-tree-sha1 = "67c0cf2525425543b080097c32c01f05cd55ada2"
+git-tree-sha1 = "bb19f87febe057575c4268b5937d428c7e1701a4"
 
     [[GAP_pkg_rds.download]]
-    sha256 = "b423cb715289e3779750e473ba3b8026983951fafecc385083a5a8fae9e8ad5c"
-    url = "https://github.com/gap-packages/rds/releases/download/v1.10/rds-1.10.tar.gz"
+    sha256 = "773bdc87056d071da6431daa2f57b159e62484d9bf471e063073aa35d2b77a91"
+    url = "https://github.com/gap-packages/rds/releases/download/v1.11/rds-1.11.tar.gz"
     [[GAP_pkg_rds.download]]
-    sha256 = "b423cb715289e3779750e473ba3b8026983951fafecc385083a5a8fae9e8ad5c"
-    url = "https://files.gap-system.org/pkg/rds-1.10.tar.gz"
+    sha256 = "773bdc87056d071da6431daa2f57b159e62484d9bf471e063073aa35d2b77a91"
+    url = "https://files.gap-system.org/pkg/rds-1.11.tar.gz"
 
 [GAP_pkg_recog]
-git-tree-sha1 = "109efabfb3949d8d1a0e0819aaff12d67d3d31ea"
+git-tree-sha1 = "f71643da847e39388550729e7cc248e4cce95a0c"
 
     [[GAP_pkg_recog.download]]
-    sha256 = "eae7deaecb263242ee378f5728e4d7a717d6d1903d9d04e099d74ba1b7c53931"
-    url = "https://github.com/gap-packages/recog/releases/download/v1.5.1/recog-1.5.1.tar.gz"
+    sha256 = "c558f0078b8116306d3abdf1dca9046dab5534c9779d82204aa3ec04f936614b"
+    url = "https://github.com/gap-packages/recog/releases/download/v1.6.0/recog-1.6.0.tar.gz"
     [[GAP_pkg_recog.download]]
-    sha256 = "eae7deaecb263242ee378f5728e4d7a717d6d1903d9d04e099d74ba1b7c53931"
-    url = "https://files.gap-system.org/pkg/recog-1.5.1.tar.gz"
+    sha256 = "c558f0078b8116306d3abdf1dca9046dab5534c9779d82204aa3ec04f936614b"
+    url = "https://files.gap-system.org/pkg/recog-1.6.0.tar.gz"
 
 [GAP_pkg_repndecomp]
-git-tree-sha1 = "98d25757a07ae08dc3fe2ae562f7c16c7c28ec1b"
+git-tree-sha1 = "d19e6aa42f0ee68ce91d0013ef0e5b25323e1899"
 
     [[GAP_pkg_repndecomp.download]]
-    sha256 = "fd9a8653ac2c019b06ce8f149b5bbff148b48f8572feed63a3464a8b27ced1d9"
-    url = "https://github.com/gap-packages/RepnDecomp/releases/download/v1.3.1/RepnDecomp-1.3.1.tar.gz"
+    sha256 = "2cee4e495e7e458f5fd529f1ce2043fdba1a31ae2bae399b68abad4868ade5b2"
+    url = "https://github.com/gap-packages/RepnDecomp/releases/download/v1.3.2/RepnDecomp-1.3.2.tar.gz"
     [[GAP_pkg_repndecomp.download]]
-    sha256 = "fd9a8653ac2c019b06ce8f149b5bbff148b48f8572feed63a3464a8b27ced1d9"
-    url = "https://files.gap-system.org/pkg/RepnDecomp-1.3.1.tar.gz"
+    sha256 = "2cee4e495e7e458f5fd529f1ce2043fdba1a31ae2bae399b68abad4868ade5b2"
+    url = "https://files.gap-system.org/pkg/RepnDecomp-1.3.2.tar.gz"
 
 [GAP_pkg_repsn]
-git-tree-sha1 = "e7284e3b168ff1113e85b96013742aa1c5deee65"
+git-tree-sha1 = "5cffa6c68490f20eeaeaa07aa8372557320a3435"
 
     [[GAP_pkg_repsn.download]]
-    sha256 = "c5c643cf24bec3cf3c0bbfc50c6aae19d0a620673d01e58b87aa88d15ea139e6"
-    url = "https://github.com/gap-packages/repsn/releases/download/v3.1.3/repsn-3.1.3.tar.gz"
+    sha256 = "2ba6361522420c53655aa2ca757f464a629a9db03e6bb43baeab4ddef2b40150"
+    url = "https://github.com/gap-packages/repsn/releases/download/v3.1.4/repsn-3.1.4.tar.gz"
     [[GAP_pkg_repsn.download]]
-    sha256 = "c5c643cf24bec3cf3c0bbfc50c6aae19d0a620673d01e58b87aa88d15ea139e6"
-    url = "https://files.gap-system.org/pkg/repsn-3.1.3.tar.gz"
+    sha256 = "2ba6361522420c53655aa2ca757f464a629a9db03e6bb43baeab4ddef2b40150"
+    url = "https://files.gap-system.org/pkg/repsn-3.1.4.tar.gz"
 
 [GAP_pkg_resclasses]
-git-tree-sha1 = "a2a0964cb90c1f783fcf2a665a487a2611c587f4"
+git-tree-sha1 = "a0ebbb1bb88245746a520ba8ae887dd247bb22b1"
 
     [[GAP_pkg_resclasses.download]]
-    sha256 = "2517bf03e4e4322d329afff81479016465a69a9c799c402cc81a0755e3a1805c"
-    url = "https://github.com/gap-packages/resclasses/releases/download/v4.7.4/resclasses-4.7.4.tar.gz"
+    sha256 = "2b4bcfad67367285af91d0843581cbbc9cee44b43c6fd43e12288cf048535417"
+    url = "https://github.com/gap-packages/resclasses/releases/download/v4.8.0/resclasses-4.8.0.tar.gz"
     [[GAP_pkg_resclasses.download]]
-    sha256 = "2517bf03e4e4322d329afff81479016465a69a9c799c402cc81a0755e3a1805c"
-    url = "https://files.gap-system.org/pkg/resclasses-4.7.4.tar.gz"
+    sha256 = "2b4bcfad67367285af91d0843581cbbc9cee44b43c6fd43e12288cf048535417"
+    url = "https://files.gap-system.org/pkg/resclasses-4.8.0.tar.gz"
 
 [GAP_pkg_ringsforhomalg]
 git-tree-sha1 = "c108f0a94b63bb51987d2d4443593010bf8d9dbc"
@@ -1359,24 +1369,24 @@ git-tree-sha1 = "5b16528f8b9de29c3306657df9f91242a06ae12d"
     url = "https://files.gap-system.org/pkg/SCSCP-2.5.0.tar.gz"
 
 [GAP_pkg_semigroups]
-git-tree-sha1 = "c91bb74d0eaa8e8e723d2c29b18fd57a9e89bc2c"
+git-tree-sha1 = "a6abf6990bbf2fa630013ce89e22269c5ce7cacf"
 
     [[GAP_pkg_semigroups.download]]
-    sha256 = "acbe1d8f3afb3ed811cab81461cc74b447e0ddf4f4f30ab47d6ef81aa21352c9"
-    url = "https://github.com/semigroups/Semigroups/releases/download/v5.6.3/semigroups-5.6.3.tar.gz"
+    sha256 = "dee7e86c795158f9fe887a5e753a6a0b976a5e97dce9775849369830c7415da1"
+    url = "https://github.com/semigroups/Semigroups/releases/download/v5.7.1/semigroups-5.7.1.tar.gz"
     [[GAP_pkg_semigroups.download]]
-    sha256 = "acbe1d8f3afb3ed811cab81461cc74b447e0ddf4f4f30ab47d6ef81aa21352c9"
-    url = "https://files.gap-system.org/pkg/semigroups-5.6.3.tar.gz"
+    sha256 = "dee7e86c795158f9fe887a5e753a6a0b976a5e97dce9775849369830c7415da1"
+    url = "https://files.gap-system.org/pkg/semigroups-5.7.1.tar.gz"
 
 [GAP_pkg_sglppow]
-git-tree-sha1 = "f196939059d1eaa760edac8a3de94381ce1bb1a1"
+git-tree-sha1 = "70a0f1053c9aeddf24ef66e509ead78dd9076867"
 
     [[GAP_pkg_sglppow.download]]
-    sha256 = "3a8c0f56a47fe9bb2a808800747b203c9e67d6eee952f85fccc0681da819aa6c"
-    url = "https://github.com/gap-packages/sglppow/releases/download/v2.6/sglppow-2.6.tar.gz"
+    sha256 = "317732b4fd4aa6cf1b37708413de59e3f5659c0b65320aba42d29991e880682b"
+    url = "https://github.com/gap-packages/sglppow/releases/download/v2.7/sglppow-2.7.tar.gz"
     [[GAP_pkg_sglppow.download]]
-    sha256 = "3a8c0f56a47fe9bb2a808800747b203c9e67d6eee952f85fccc0681da819aa6c"
-    url = "https://files.gap-system.org/pkg/sglppow-2.6.tar.gz"
+    sha256 = "317732b4fd4aa6cf1b37708413de59e3f5659c0b65320aba42d29991e880682b"
+    url = "https://files.gap-system.org/pkg/sglppow-2.7.tar.gz"
 
 [GAP_pkg_sgpviz]
 git-tree-sha1 = "cb2149b0a0aedeaee012d0d223189232d8a285ed"
@@ -1419,14 +1429,14 @@ git-tree-sha1 = "7a42c929d2a89852337574d13f2f17f09538c167"
     url = "https://files.gap-system.org/pkg/sl2-reps-1.1.tar.gz"
 
 [GAP_pkg_sla]
-git-tree-sha1 = "f6353215406b277253336193280ff6e3b42005c1"
+git-tree-sha1 = "a0655f0bb073fa357aa6e64236faff8debb85533"
 
     [[GAP_pkg_sla.download]]
-    sha256 = "efcfb86635f2f3e81afdd3a053023b58d79cee871140f0699b53172974dbe866"
-    url = "https://github.com/gap-packages/sla/releases/download/v1.6.2/sla-1.6.2.tar.gz"
+    sha256 = "08c47a7a49ef335cfffb0ad17056ecf27ef78e74d25d1facfcbfd0784db376c5"
+    url = "https://github.com/gap-packages/sla/releases/download/v1.6.3/sla-1.6.3.tar.gz"
     [[GAP_pkg_sla.download]]
-    sha256 = "efcfb86635f2f3e81afdd3a053023b58d79cee871140f0699b53172974dbe866"
-    url = "https://files.gap-system.org/pkg/sla-1.6.2.tar.gz"
+    sha256 = "08c47a7a49ef335cfffb0ad17056ecf27ef78e74d25d1facfcbfd0784db376c5"
+    url = "https://files.gap-system.org/pkg/sla-1.6.3.tar.gz"
 
 [GAP_pkg_smallantimagmas]
 git-tree-sha1 = "7a92cd91adf61381165f50f3e65b595382ba402d"
@@ -1439,14 +1449,14 @@ git-tree-sha1 = "7a92cd91adf61381165f50f3e65b595382ba402d"
     url = "https://files.gap-system.org/pkg/smallantimagmas-v0.6.0.tar.gz"
 
 [GAP_pkg_smallclassnr]
-git-tree-sha1 = "4f028c5d4a8012886bdca8f4bfe573fb9481d0ac"
+git-tree-sha1 = "4f6672ea5ffb622e622f596b2ad63fdd0b836bcd"
 
     [[GAP_pkg_smallclassnr.download]]
-    sha256 = "befb92b38a65c95172a72bcb4be0db7a7e0a8419f71256df64659575277ef28b"
-    url = "https://github.com/stertooy/SmallClassNr/releases/download/v1.7.0/SmallClassNr-1.7.0.tar.gz"
+    sha256 = "3d1488598de1024617ba767d40a21c0894c996b3dbc5a9836aafecd75a45c03d"
+    url = "https://github.com/stertooy/SmallClassNr/releases/download/v1.7.3/SmallClassNr-1.7.3.tar.gz"
     [[GAP_pkg_smallclassnr.download]]
-    sha256 = "befb92b38a65c95172a72bcb4be0db7a7e0a8419f71256df64659575277ef28b"
-    url = "https://files.gap-system.org/pkg/SmallClassNr-1.7.0.tar.gz"
+    sha256 = "3d1488598de1024617ba767d40a21c0894c996b3dbc5a9836aafecd75a45c03d"
+    url = "https://files.gap-system.org/pkg/SmallClassNr-1.7.3.tar.gz"
 
 [GAP_pkg_smallgrp]
 git-tree-sha1 = "12e8dd905bb078ce953af641fc0d69e74fb48c6d"
@@ -1459,14 +1469,14 @@ git-tree-sha1 = "12e8dd905bb078ce953af641fc0d69e74fb48c6d"
     url = "https://files.gap-system.org/pkg/SmallGrp-1.7.0.tar.gz"
 
 [GAP_pkg_smallsemi]
-git-tree-sha1 = "a7e4699ccd9af8b601e7f38cb044a0d55fc1cba4"
+git-tree-sha1 = "2ac0a0a7196f838c02f5ae7c0206c4122392cbd9"
 
     [[GAP_pkg_smallsemi.download]]
-    sha256 = "9771bd048021cfbde4b36bdb29ca85d3243e9edbfe6430b1041bcebaaa3af878"
-    url = "https://github.com/gap-packages/smallsemi/releases/download/v0.7.2/smallsemi-0.7.2.tar.gz"
+    sha256 = "b08fdd3330a0aa59ba7bf638169eed393a24ba921298b3ce4b17de48e98f5b5d"
+    url = "https://github.com/gap-packages/smallsemi/releases/download/v0.7.4/smallsemi-0.7.4.tar.gz"
     [[GAP_pkg_smallsemi.download]]
-    sha256 = "9771bd048021cfbde4b36bdb29ca85d3243e9edbfe6430b1041bcebaaa3af878"
-    url = "https://files.gap-system.org/pkg/smallsemi-0.7.2.tar.gz"
+    sha256 = "b08fdd3330a0aa59ba7bf638169eed393a24ba921298b3ce4b17de48e98f5b5d"
+    url = "https://files.gap-system.org/pkg/smallsemi-0.7.4.tar.gz"
 
 [GAP_pkg_sonata]
 git-tree-sha1 = "e7be0a033c74ec1089fbd4d2e765098ea46c992f"
@@ -1479,14 +1489,14 @@ git-tree-sha1 = "e7be0a033c74ec1089fbd4d2e765098ea46c992f"
     url = "https://files.gap-system.org/pkg/sonata-2.9.8.tar.gz"
 
 [GAP_pkg_sophus]
-git-tree-sha1 = "4c406cd4e2cffb589b4ac16b44584f00befd571d"
+git-tree-sha1 = "44da1b33846e1e2d4407a2ad58d072c7b3cd2c05"
 
     [[GAP_pkg_sophus.download]]
-    sha256 = "cd7f173d7122b1e72a1f8ae3131e7685cd586dd362bd7efd21fe542fac5411c3"
-    url = "https://github.com/gap-packages/sophus/releases/download/v1.27/sophus-1.27.tar.gz"
+    sha256 = "a3528a1c9844473172cc1e49399126263ae8b02ee772eacdc84e5be8d5654863"
+    url = "https://github.com/gap-packages/sophus/releases/download/v1.28/sophus-1.28.tar.gz"
     [[GAP_pkg_sophus.download]]
-    sha256 = "cd7f173d7122b1e72a1f8ae3131e7685cd586dd362bd7efd21fe542fac5411c3"
-    url = "https://files.gap-system.org/pkg/sophus-1.27.tar.gz"
+    sha256 = "a3528a1c9844473172cc1e49399126263ae8b02ee772eacdc84e5be8d5654863"
+    url = "https://files.gap-system.org/pkg/sophus-1.28.tar.gz"
 
 [GAP_pkg_sotgrps]
 git-tree-sha1 = "8c0cac24d75880edc53e84a33edb0eaaa00d2177"
@@ -1499,24 +1509,24 @@ git-tree-sha1 = "8c0cac24d75880edc53e84a33edb0eaaa00d2177"
     url = "https://files.gap-system.org/pkg/SOTGrps-1.4.tar.gz"
 
 [GAP_pkg_spinsym]
-git-tree-sha1 = "9949383ff2d6ec81de7700cf87f54df349d92cd8"
+git-tree-sha1 = "0e59144e044440e2c3bd2c2fddfe228fd7124814"
 
     [[GAP_pkg_spinsym.download]]
-    sha256 = "700b55f0b00b5578e2de014b286b815777644dde605c60f2095c8555eb508587"
-    url = "https://github.com/gap-packages/spinsym/releases/download/v1.5.2/spinsym-1.5.2.tar.gz"
+    sha256 = "e3a62cbfdcbc5069bc72d405961cffb7934e7392a8a58fdc563dd505d37403d0"
+    url = "https://github.com/gap-packages/spinsym/releases/download/v1.6.0/spinsym-1.6.0.tar.gz"
     [[GAP_pkg_spinsym.download]]
-    sha256 = "700b55f0b00b5578e2de014b286b815777644dde605c60f2095c8555eb508587"
-    url = "https://files.gap-system.org/pkg/spinsym-1.5.2.tar.gz"
+    sha256 = "e3a62cbfdcbc5069bc72d405961cffb7934e7392a8a58fdc563dd505d37403d0"
+    url = "https://files.gap-system.org/pkg/spinsym-1.6.0.tar.gz"
 
 [GAP_pkg_standardff]
-git-tree-sha1 = "28827b60cbeb2aceb8825eb956aec446d8cf5e12"
+git-tree-sha1 = "adb4e5e5d0c7c8bce5e7c7ed08ae7bd9966f3df9"
 
     [[GAP_pkg_standardff.download]]
-    sha256 = "7e9ffeb9dbe0ddab862a524b1379c09732ef7b40bea2b04ce01db3fb9c27e28e"
-    url = "https://www.math.rwth-aachen.de/~Frank.Luebeck/gap/StandardFF//StandardFF-1.0.tar.gz"
+    sha256 = "ebe19bc5e6f150d41366223141dec44e0aad58b40d6bfd04abccd9b6f21256db"
+    url = "https://www.math.rwth-aachen.de/~Frank.Luebeck/gap/StandardFF//StandardFF-1.1.tar.gz"
     [[GAP_pkg_standardff.download]]
-    sha256 = "7e9ffeb9dbe0ddab862a524b1379c09732ef7b40bea2b04ce01db3fb9c27e28e"
-    url = "https://files.gap-system.org/pkg/StandardFF-1.0.tar.gz"
+    sha256 = "ebe19bc5e6f150d41366223141dec44e0aad58b40d6bfd04abccd9b6f21256db"
+    url = "https://files.gap-system.org/pkg/StandardFF-1.1.tar.gz"
 
 [GAP_pkg_symbcompcc]
 git-tree-sha1 = "60db7558f9f36be4b22f3194912806b102283090"
@@ -1579,14 +1589,14 @@ git-tree-sha1 = "0308e773edbd0fa6000220e96226e6aa5aaad28d"
     url = "https://files.gap-system.org/pkg/transgrp3.6.5.tar.gz"
 
 [GAP_pkg_twistedconjugacy]
-git-tree-sha1 = "f91101618ce445780bdd63507ebe43ed86b82634"
+git-tree-sha1 = "bea00996ea907dc7adfb517a32ea3d375b5aeea4"
 
     [[GAP_pkg_twistedconjugacy.download]]
-    sha256 = "8aed5f1c8d9b96e5c7225322e1c061719907021c250ccb9dbfac069ad349ebbe"
-    url = "https://github.com/stertooy/TwistedConjugacy/releases/download/v3.4.1/TwistedConjugacy-3.4.1.tar.gz"
+    sha256 = "4939011a010cc3925fe70cf33791a0cbe0181d7c560a2d251658bfc34d4815f6"
+    url = "https://github.com/stertooy/TwistedConjugacy/releases/download/v3.5.0/TwistedConjugacy-3.5.0.tar.gz"
     [[GAP_pkg_twistedconjugacy.download]]
-    sha256 = "8aed5f1c8d9b96e5c7225322e1c061719907021c250ccb9dbfac069ad349ebbe"
-    url = "https://files.gap-system.org/pkg/TwistedConjugacy-3.4.1.tar.gz"
+    sha256 = "4939011a010cc3925fe70cf33791a0cbe0181d7c560a2d251658bfc34d4815f6"
+    url = "https://files.gap-system.org/pkg/TwistedConjugacy-3.5.0.tar.gz"
 
 [GAP_pkg_typeset]
 git-tree-sha1 = "99472abb6c0d6000f70de922198d741ebd115300"
@@ -1629,14 +1639,14 @@ git-tree-sha1 = "663c02deb9eab543d853abe771f6fdb7d89de726"
     url = "https://files.gap-system.org/pkg/unitlib-5.1.0.tar.gz"
 
 [GAP_pkg_utils]
-git-tree-sha1 = "ab1a98e6bb4f5f1d77a30b1178cff465d92c34d5"
+git-tree-sha1 = "f921514aa0085ccae9d403ba79ed568ab3945436"
 
     [[GAP_pkg_utils.download]]
-    sha256 = "76f5369299b91e46431884e557e326eaaa82809af00ce01982f0331abfba23ec"
-    url = "https://github.com/gap-packages/utils/releases/download/v0.98/utils-0.98.tar.gz"
+    sha256 = "04d1f23a792ba95eebbf05caa889d29a6a2a5e6419706f7430731f30d8842656"
+    url = "https://github.com/gap-packages/utils/releases/download/v1.02/utils-1.02.tar.gz"
     [[GAP_pkg_utils.download]]
-    sha256 = "76f5369299b91e46431884e557e326eaaa82809af00ce01982f0331abfba23ec"
-    url = "https://files.gap-system.org/pkg/utils-0.98.tar.gz"
+    sha256 = "04d1f23a792ba95eebbf05caa889d29a6a2a5e6419706f7430731f30d8842656"
+    url = "https://files.gap-system.org/pkg/utils-1.02.tar.gz"
 
 [GAP_pkg_uuid]
 git-tree-sha1 = "3edf3e902bac4378d681b3e6fb298d11e65618fd"
@@ -1659,14 +1669,14 @@ git-tree-sha1 = "760010196f831b792248db7ac6375fb7e5bdea0b"
     url = "https://files.gap-system.org/pkg/walrus-0.9993.tar.gz"
 
 [GAP_pkg_wedderga]
-git-tree-sha1 = "62468a0a7ed7c94119636ca2211ee12f756200cf"
+git-tree-sha1 = "a625d46b22c066fbbc5dec704d149d9a231f7510"
 
     [[GAP_pkg_wedderga.download]]
-    sha256 = "d24632aad323db0e03cf68642a43fc769ab9e80c8842826d5b87f8e33b32f282"
-    url = "https://github.com/gap-packages/wedderga/releases/download/v4.12.1/wedderga-4.12.1.tar.gz"
+    sha256 = "2bd240942c453a3c882336b0dd4c4ffe2f5dbf0f601f16c5aa150d5e34f8e980"
+    url = "https://github.com/gap-packages/wedderga/releases/download/v4.12.2/wedderga-4.12.2.tar.gz"
     [[GAP_pkg_wedderga.download]]
-    sha256 = "d24632aad323db0e03cf68642a43fc769ab9e80c8842826d5b87f8e33b32f282"
-    url = "https://files.gap-system.org/pkg/wedderga-4.12.1.tar.gz"
+    sha256 = "2bd240942c453a3c882336b0dd4c4ffe2f5dbf0f601f16c5aa150d5e34f8e980"
+    url = "https://files.gap-system.org/pkg/wedderga-4.12.2.tar.gz"
 
 [GAP_pkg_wpe]
 git-tree-sha1 = "180255d50cf2971014006fe2179a9489da1f87d6"
@@ -1679,24 +1689,24 @@ git-tree-sha1 = "180255d50cf2971014006fe2179a9489da1f87d6"
     url = "https://files.gap-system.org/pkg/WPE-0.8.tar.gz"
 
 [GAP_pkg_xgap]
-git-tree-sha1 = "aade97aed2acd1688c4eefcc9d99a2aa1705a52f"
+git-tree-sha1 = "6e1cf333dd190af4d979404bfee1d3bffa8dd413"
 
     [[GAP_pkg_xgap.download]]
-    sha256 = "5330f59825c662670cb5e40f6500c76c318760c7dd403cfb40ed8772ed93a3ff"
-    url = "https://github.com/gap-packages/xgap/releases/download/v4.33/xgap-4.33.tar.gz"
+    sha256 = "e9ae8bcdc4a2a09629ffc8e12205d9cc59ff23744f525c5ba151751be0cdef42"
+    url = "https://github.com/gap-packages/xgap/releases/download/v4.34/xgap-4.34.tar.gz"
     [[GAP_pkg_xgap.download]]
-    sha256 = "5330f59825c662670cb5e40f6500c76c318760c7dd403cfb40ed8772ed93a3ff"
-    url = "https://files.gap-system.org/pkg/xgap-4.33.tar.gz"
+    sha256 = "e9ae8bcdc4a2a09629ffc8e12205d9cc59ff23744f525c5ba151751be0cdef42"
+    url = "https://files.gap-system.org/pkg/xgap-4.34.tar.gz"
 
 [GAP_pkg_xmod]
-git-tree-sha1 = "7c4380610bf609cbbaf20e40effccb5c762ff432"
+git-tree-sha1 = "2bc93b058f3b1c2f5ffc6cfb48750054aa1467ad"
 
     [[GAP_pkg_xmod.download]]
-    sha256 = "f76952b399ff4b6f14ae0e561be71d0eb6338917e4722b2cbafc72e158becc32"
-    url = "https://github.com/gap-packages/xmod/releases/download/v2.99/XMod-2.99.tar.gz"
+    sha256 = "1073e32670ce709561f7aca1a8176a1a60fa09182c4fcabd1cccc2622c75fa3c"
+    url = "https://github.com/gap-packages/xmod/releases/download/v3.01/XMod-3.01.tar.gz"
     [[GAP_pkg_xmod.download]]
-    sha256 = "f76952b399ff4b6f14ae0e561be71d0eb6338917e4722b2cbafc72e158becc32"
-    url = "https://files.gap-system.org/pkg/XMod-2.99.tar.gz"
+    sha256 = "1073e32670ce709561f7aca1a8176a1a60fa09182c4fcabd1cccc2622c75fa3c"
+    url = "https://files.gap-system.org/pkg/XMod-3.01.tar.gz"
 
 [GAP_pkg_xmodalg]
 git-tree-sha1 = "eebbc7f71bc46a624f7d641d088e2bcc13561b73"
