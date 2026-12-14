@@ -246,14 +246,26 @@ All JLLs are deployed to `Pkg.devdir()`, so point it to an empty directory:
        cd GAP_pkg_foo
        julia --project=../../.. build_tarballs.jl --verbose --deploy=local
 
+   `update.jl` skips recipes without a `gap_version`, e.g. `GAP_pkg_ace`;
+   they don't depend on `GAP_jll` and need no rebuild.
+
 4. In GAP.jl, apply steps 7.1 and 7.5 of "Updating GAP", and develop
    the JLLs:
 
        julia --project -e 'using Pkg; d = ENV["JULIA_PKG_DEVDIR"]; Pkg.develop([PackageSpec(path=joinpath(d, p)) for p in readdir(d) if startswith(p, "GAP")])'
 
+   This adds a `[sources]` section to `Project.toml`; don't commit it.
    `etc/update_jll_versions.jl` only knows registered versions, so set the
-   `GAP*_jll` compat bounds to the deployed versions by hand. Then run the
-   GAP.jl tests:
+   `GAP*_jll` compat bounds to the deployed versions:
+
+       for d in $JULIA_PKG_DEVDIR/GAP*; do
+         p=$(basename $d)
+         v=$(sed -n 's/^version = "\([^"+]*\).*"/\1/p' $d/Project.toml)
+         op="~"; [ $p = GAP_pkg_juliainterface_jll ] && op="="
+         sed -i "/^\[compat\]/,\$ s/^$p = .*/$p = \"$op$v\"/" Project.toml
+       done
+
+   Then run the GAP.jl tests:
 
        julia --project -e 'using Pkg; Pkg.test("GAP")'
 
