@@ -1,5 +1,10 @@
 # Changes in GAP.jl
 
+## Version 0.18.0-DEV (released YYYY-MM-DD)
+
+- **Breaking:** Update to GAP 4.17.0
+- Update the GAP package distribution to 4.17.0
+
 ## Version 0.17.12 (released 2026-11-30)
 
 - Declare compatibility with AbstractAlgebra 0.52
