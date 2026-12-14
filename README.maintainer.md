@@ -207,6 +207,63 @@ all of the JLL packages that depend on GAP.
 
 8. (Optional) Release a new `GAP.jl` (see above).
 
+### Testing a GAP pre-release
 
-# TODOs for this document:
-- Add instructions for testing the new GAP version (or rather a GAP pre-release) locally against GAP.jl and Oscar.jl.
+To test a GAP pre-release against GAP.jl and Oscar.jl, build the JLLs from the
+Yggdrasil recipes as in "Updating GAP", but deploy them locally instead of
+registering them. Keep the changes for the final release on one branch per
+recipe, and local-only changes in separate commits on top.
+
+All JLLs are deployed to `Pkg.devdir()`, so point it to an empty directory:
+
+    export JULIA_PKG_DEVDIR=$HOME/gap-prerelease/jlls
+
+1. Update the GAP recipe as in step 1 of "Updating GAP". Choose a `version`
+   below that of the final release, e.g. `400.1690.0` for `4.17.0-beta1`
+   (the release gets `400.1700.0`). Then build it and turn the deployed
+   `GAP_jll` into a git repository, so the `GAP_pkg_*` recipes can depend on it:
+
+       cd G/GAP
+       julia --project build_tarballs.jl --verbose --deploy=local
+       cd $JULIA_PKG_DEVDIR/GAP_jll && git init && git add -A && git commit -m "local build"
+
+   Without a platform argument, this builds all platforms. For a quicker test,
+   pass the host platform, e.g. `x86_64-linux-gnu-julia_version+1.12.0`.
+
+2. Update and build the GAP_lib recipe the same way.
+
+3. In `G/GAP_pkg`, update `update.jl` as in step 5 of "Updating GAP". In a
+   local-only commit, set the `GitSource` in
+   `GAP_pkg_juliainterface/build_tarballs.jl` to the GAP.jl commit to test,
+   and replace the `GAP_jll` dependency in `common.jl` and
+   `GAP_pkg_juliainterface/build_tarballs.jl` by
+
+       Dependency(PackageSpec(name="GAP_jll", path=joinpath(Pkg.devdir(), "GAP_jll")))
+
+   Then run `update.jl` and build each updated recipe. `G/GAP_pkg` has its
+   own `Project.toml`, so pass the Yggdrasil root as project:
+
+       cd GAP_pkg_foo
+       julia --project=../../.. build_tarballs.jl --verbose --deploy=local
+
+4. In GAP.jl, apply steps 7.1 and 7.5 of "Updating GAP", and develop
+   the JLLs:
+
+       julia --project -e 'using Pkg; d = ENV["JULIA_PKG_DEVDIR"]; Pkg.develop([PackageSpec(path=joinpath(d, p)) for p in readdir(d) if startswith(p, "GAP")])'
+
+   `etc/update_jll_versions.jl` only knows registered versions, so set the
+   `GAP*_jll` compat bounds to the deployed versions by hand. Then run the
+   GAP.jl tests:
+
+       julia --project -e 'using Pkg; Pkg.test("GAP")'
+
+5. Next to the clones of GAP.jl and Oscar.jl, run Oscar's test subsets in a
+   temporary environment with both and the JLLs developed:
+
+       for s in short long book; do
+         OSCAR_TEST_SUBSET=$s julia --project=@temp -e '
+           using Pkg
+           d = ENV["JULIA_PKG_DEVDIR"]
+           Pkg.develop([PackageSpec(path="GAP.jl"); PackageSpec(path="Oscar.jl"); [PackageSpec(path=joinpath(d, p)) for p in readdir(d) if startswith(p, "GAP")]])
+           Pkg.test("Oscar"; test_args=["-j16"])'
+       done
