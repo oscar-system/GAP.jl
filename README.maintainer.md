@@ -148,7 +148,7 @@ happening on a new julia release or on julia nightly.
 After a new GAP version is released, the following steps are necessary to update
 all of the JLL packages that depend on GAP.
 
-1. Update the GAP build recipe with the new `upstream_version` and SHA256 of the release tarball.
+1. Update the GAP build recipe with the new `upstream_version` and SHA256 of `gap-<version>-core.tar.gz`.
    Furthermore, update the `version`; usually this is the `upstream_version` component-wise
    multiplied by 100.
    > ex: <https://github.com/JuliaPackaging/Yggdrasil/pull/12345>
@@ -156,7 +156,7 @@ all of the JLL packages that depend on GAP.
 2. Wait for the Yggdrasil merge, and wait for the registry.
    > ex: <https://github.com/JuliaRegistries/General/pull/140789>
 
-3. Update the GAP_lib build recipe with the new `upstream_version` and SHA256 of the release tarball.
+3. Update the GAP_lib build recipe with the new `upstream_version` and SHA256 of `gap-<version>.tar.gz`.
    Furthermore, update the `version`; usually this is the `upstream_version` component-wise
    multiplied by 100.
    > ex: <https://github.com/JuliaPackaging/Yggdrasil/pull/12346>
@@ -195,8 +195,8 @@ all of the JLL packages that depend on GAP.
       `Project.toml` still differs from the juliainterface `upstream_version` chosen in step 5.
    4. If the GAP release is not ABI-compatible with the previous one, update the minor part of the version
       of `GAP.jl` in its `Project.toml`
-   5. If the GAP kernel major version changed, update `GAP_JLL_KERNEL_MAJOR_VERSION`
-      in `src/GAP_pkg.jl` accordingly.
+   5. If the GAP kernel major version (`kernel_major_version` in GAP's `configure.ac`) changed,
+      update `GAP_JLL_KERNEL_MAJOR_VERSION` in `src/GAP_pkg.jl` accordingly.
    6. If the GAP release was created from a new release branch (e.g. `stable-4.15` instead of `stable-4.14`),
       then update occurrences in `.github/workflows/gap.yml` accordingly. Furthermore, rename the subfolders
       of `.github/workflows/GAP_patches/` accordingly.
@@ -214,9 +214,9 @@ Yggdrasil recipes as in "Updating GAP", but deploy them locally instead of
 registering them. Keep the changes for the final release on one branch per
 recipe, and local-only changes in separate commits on top.
 
-All JLLs are deployed to `Pkg.devdir()`, so point it to an empty directory:
-
-    export JULIA_PKG_DEVDIR=$HOME/gap-prerelease/jlls
+All JLLs are deployed to `Pkg.devdir()`, by default `~/.julia/dev`.
+Deploying again for a later pre-release overwrites the JLLs there, but only
+for the platforms built, so build the same platforms each time.
 
 1. Update the GAP recipe as in step 1 of "Updating GAP". Choose a `version`
    below that of the final release, e.g. `400.1690.0` for `4.17.0-beta1`
@@ -225,7 +225,9 @@ All JLLs are deployed to `Pkg.devdir()`, so point it to an empty directory:
 
        cd G/GAP
        julia --project build_tarballs.jl --verbose --deploy=local
-       cd $JULIA_PKG_DEVDIR/GAP_jll && git init && git add -A && git commit -m "local build"
+       cd ~/.julia/dev/GAP_jll && git init && git add -A && git commit -m "local build"
+
+   After deploying again, commit again; the recipes use the committed state.
 
    Without a platform argument, this builds all platforms. For a quicker test,
    pass the host platform, e.g. `x86_64-linux-gnu-julia_version+1.12.0`.
@@ -234,8 +236,8 @@ All JLLs are deployed to `Pkg.devdir()`, so point it to an empty directory:
 
 3. In `G/GAP_pkg`, update `update.jl` as in step 5 of "Updating GAP". In a
    local-only commit, set the `GitSource` in
-   `GAP_pkg_juliainterface/build_tarballs.jl` to the GAP.jl commit to test,
-   and replace the `GAP_jll` dependency in `common.jl` and
+   `GAP_pkg_juliainterface/build_tarballs.jl` to the GAP.jl commit to test
+   (it must be pushed to GitHub), and replace the `GAP_jll` dependency in `common.jl` and
    `GAP_pkg_juliainterface/build_tarballs.jl` by
 
        Dependency(PackageSpec(name="GAP_jll", path=joinpath(Pkg.devdir(), "GAP_jll")))
@@ -252,13 +254,13 @@ All JLLs are deployed to `Pkg.devdir()`, so point it to an empty directory:
 4. In GAP.jl, apply steps 7.1 and 7.5 of "Updating GAP", and develop
    the JLLs:
 
-       julia --project -e 'using Pkg; d = ENV["JULIA_PKG_DEVDIR"]; Pkg.develop([PackageSpec(path=joinpath(d, p)) for p in readdir(d) if startswith(p, "GAP")])'
+       julia --project -e 'using Pkg; d = Pkg.devdir(); Pkg.develop([PackageSpec(path=joinpath(d, p)) for p in readdir(d) if startswith(p, "GAP")])'
 
    This adds a `[sources]` section to `Project.toml`; don't commit it.
    `etc/update_jll_versions.jl` only knows registered versions, so set the
    `GAP*_jll` compat bounds to the deployed versions:
 
-       for d in $JULIA_PKG_DEVDIR/GAP*; do
+       for d in ~/.julia/dev/GAP*; do
          p=$(basename $d)
          v=$(sed -n 's/^version = "\([^"+]*\).*"/\1/p' $d/Project.toml)
          op="~"; [ $p = GAP_pkg_juliainterface_jll ] && op="="
@@ -275,7 +277,7 @@ All JLLs are deployed to `Pkg.devdir()`, so point it to an empty directory:
        for s in short long book; do
          OSCAR_TEST_SUBSET=$s julia --project=@temp -e '
            using Pkg
-           d = ENV["JULIA_PKG_DEVDIR"]
+           d = Pkg.devdir()
            Pkg.develop([PackageSpec(path="GAP.jl"); PackageSpec(path="Oscar.jl"); [PackageSpec(path=joinpath(d, p)) for p in readdir(d) if startswith(p, "GAP")]])
            Pkg.test("Oscar"; test_args=["-j16"])'
        done
