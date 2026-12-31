@@ -1,8 +1,3 @@
-```@meta
-CurrentModule = GAP
-DocTestSetup = :(using GAP)
-```
-
 # Conversions
 
 One of the main ideas of GAP.jl is that *automatic* conversions of Julia objects

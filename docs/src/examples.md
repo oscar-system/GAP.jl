@@ -1,8 +1,3 @@
-```@meta
-CurrentModule = GAP
-DocTestSetup = :(using GAP)
-```
-
 # Examples
 
 ## Analyzing Rubik's Cube using GAP.jl

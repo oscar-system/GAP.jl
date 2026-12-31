@@ -1,8 +1,3 @@
-```@meta
-CurrentModule = GAP
-DocTestSetup = :(using GAP)
-```
-
 # Basics
 
 ## Accessing GAP from Julia

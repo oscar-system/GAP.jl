@@ -1,8 +1,3 @@
-```@meta
-CurrentModule = GAP
-DocTestSetup = :(using GAP)
-```
-
 # Managing GAP packages
 
 The following functions allow one to load/install/update/remove/locate
