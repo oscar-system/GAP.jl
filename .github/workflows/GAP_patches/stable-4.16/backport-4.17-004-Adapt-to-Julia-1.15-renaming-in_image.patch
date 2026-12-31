@@ -1,0 +1,60 @@
+From 79bc87cf3c9dc1a1f9614172e1bd2aca07105611 Mon Sep 17 00:00:00 2001
+From: Max Horn <max@quendi.de>
+Date: Mon, 16 Nov 2026 12:25:00 +0100
+Subject: [PATCH 1/2] julia-gc: Adapt to Julia 1.15 renaming `in_image` (#6848)
+
+Backport of gap-system/gap#6848 to v4.16.1; drop it once GAP is updated
+to v4.17.0.
+
+JuliaLang/julia#64913 renamed the `in_image` bits in a Julia object's
+header to `perm` and also sets them on objects from `jl_gc_permobj`.
+Both kinds are never freed, so `ValidTypeOfMarkedObj` may accept a
+datatype with either. Without this, `julia_gc.c` does not compile
+against Julia nightly.
+
+Assisted-by: Generative AI
+(cherry picked from commit 339fd77081b67ee796515bb61d7b6a3971104830)
+---
+ src/julia_gc.c | 20 +++++++++++++++-----
+ 1 file changed, 15 insertions(+), 5 deletions(-)
+
+diff --git a/src/julia_gc.c b/src/julia_gc.c
+index cfd7904..3943303 100644
+--- a/src/julia_gc.c
++++ b/src/julia_gc.c
+@@ -292,11 +292,22 @@ static inline int JMarkTyped(jl_ptls_t ptls, void * obj, jl_datatype_t * ty)
+     return MarkQueueObj(ptls, obj);
+ }
+ 
++// Return whether `v` is never freed, as indicated by bits in its header:
++// it lives in a system or package image, or (since Julia 1.15) was
++// allocated by `jl_gc_permobj`.
++static inline int IsPermanentObj(jl_value_t * v)
++{
++#if JULIA_VERSION_MAJOR == 1 && JULIA_VERSION_MINOR < 15
++    return jl_astaggedvalue(v)->bits.in_image;
++#else
++    return jl_astaggedvalue(v)->bits.perm;
++#endif
++}
++
+ // Check that `obj` is still allocated and not on a free list already,
+ // by verifying that its type is a valid datatype object. A datatype is
+-// either a pool object, or lives in a system or package image (e.g. the
+-// types of GAP.jl bags after loading it from a precompiled image), as
+-// indicated by the `in_image` bit in its header.
++// either a pool object, or permanent (e.g. the types of GAP.jl bags after
++// loading it from a precompiled image).
+ static inline int ValidTypeOfMarkedObj(void * obj)
+ {
+     jl_value_t * ty = jl_typeof(obj);
+@@ -304,8 +315,7 @@ static inline int ValidTypeOfMarkedObj(void * obj)
+     // pointer into a pool page; check before dereferencing it
+     if (ty == NULL)
+         return 0;
+-    if (jl_gc_internal_obj_base_ptr(ty) != ty &&
+-        !jl_astaggedvalue(ty)->bits.in_image)
++    if (jl_gc_internal_obj_base_ptr(ty) != ty && !IsPermanentObj(ty))
+         return 0;
+     return jl_typeis(ty, jl_datatype_type);
+ }
