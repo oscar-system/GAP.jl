@@ -143,7 +143,7 @@ function create_sysinfo_gap_and_gac(dir::String)
 
     # set include flags
     gap_include = joinpath(gap_prefix, "include", "gap", "extra")
-    sysinfo["GAP_CPPFLAGS"] = "-I$(gap_include) -DUSE_JULIA_GC=1 -DUSE_GAP_INSIDE_JULIA=1"
+    sysinfo["GAP_CPPFLAGS"] = "-I$(gap_include) -isystem $(includeDir()) -DUSE_JULIA_GC=1 -DUSE_GAP_INSIDE_JULIA=1"
 
     # set linker flags; since these are meant for use for GAP packages,
     # add the necessary flags to link against libgap

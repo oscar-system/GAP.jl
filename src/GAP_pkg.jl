@@ -71,7 +71,7 @@ end
 
 # GAP kernel major version the `GAP_pkg_*_jll` kernel extensions are built
 # against; bump together with the `GAP_jll` compat bound
-const GAP_JLL_KERNEL_MAJOR_VERSION = 11
+const GAP_JLL_KERNEL_MAJOR_VERSION = 12
 
 kernel_major_versions_match() = parse(Int, sysinfo["GAP_KERNEL_MAJOR_VERSION"]) == GAP_JLL_KERNEL_MAJOR_VERSION
 
