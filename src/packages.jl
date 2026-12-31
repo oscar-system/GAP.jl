@@ -100,7 +100,7 @@ end
 # point PackageManager to `pkgdir`
 function set_packagemanager_dir(pkgdir::AbstractString)
     mkpath(pkgdir)
-    Globals.PKGMAN_CustomPackageDir = GapObj(realpath(pkgdir)) # `realpath` due to https://github.com/gap-system/gap/pull/5930#issuecomment-5731681277
+    Globals.PKGMAN_CustomPackageDir = GapObj(pkgdir)
 end
 
 # helper for temporarily setting the info levels
